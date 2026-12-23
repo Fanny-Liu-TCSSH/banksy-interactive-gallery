@@ -1,17 +1,16 @@
-# GitHub Pages 部署
+# GitHub Pages 公開照片版
 
-公開儲存庫只接收 `_site/` 內的允許檔案。不要從上層 Graffiti 或本專案直接 `git add .` 後發布；這些路徑含本機照片或其他既有專案。
+公開網站：[BANKSY — Art or Vandalism?](https://fanny-liu-tcssh.github.io/banksy-interactive-gallery/)。儲存庫：[banksy-interactive-gallery](https://github.com/Fanny-Liu-TCSSH/banksy-interactive-gallery)。Pages 來源為 main → /(root)。
 
-1. 在本專案執行 `node scripts/inventory.mjs`、`npm run build`、`npm test`。
-2. 用 `node scripts/serve.mjs --public` 檢查子目錄版本。公開輸出應為零照片，`local-assets.js` 是空物件。
-3. 將 `_site/` 的內容放入 `banksy-interactive-gallery` 儲存庫根目錄；保留 `.nojekyll`。
-4. 推送 main，Pages 選 Deploy from a branch → main → /(root)。
-5. 等待 Pages 部署成功，檢查首頁、資料／CSS／JS、手機、來源頁及 Load my photos。照片只在本機選檔後顯示。
+目前公開版本包含 34 張展場照片。一般使用者開啟網站即會自動載入，不需要任何本機檔案、伺服器或選檔步驟。圖片從網站自身 images/exhibition 路徑載入。
 
-網站全用相對路徑，不使用 `/assets/...` 絕對根路徑，支援 GitHub Pages 子目錄。公開輸出包含 release-manifest.json，應顯示 teacherImages、artworkImages、unapprovedImages 均為 0。
+1. 修改 data.js、app.js 或 styles.css。圖片資料保存在 public-image-records.json 與 public-assets.js。
+2. 執行 npm run build；建置程序只複製明確列出的程式、教材及 34 張照片，並逐張驗證雜湊與公開展示紀錄。
+3. 執行 npm test 及需要的瀏覽器檢查。
+4. 執行 node scripts/stage-publish.mjs，將公開包放入 .publish。
+5. 執行 node scripts/publish-reviewed.mjs，提交並推送至既有儲存庫。
+6. 等待最新 Pages build 成功，再驗證公開網址的主視覺、作品牆、圖片路徑與手機版。
 
-若權利將來確認，不直接把本機資料夾複製到公開儲存庫。先更新授權紀錄，逐件檢視權利範圍，再修改有審查的公開圖片建置流程。
+所有資源皆為相對路徑；.nojekyll 會一併發布。local-assets.js 在公開包中仍是空物件，公開照片改由 public-assets.js 提供。沒有包含教師電腦的絕對路徑，亦沒有把 images/local、相機原檔、review 或其他既有專案一起上傳。
 
-本機照片不在公開版，因此網站上的 Load my photos 是教師開課步驟，並不是圖片上傳授權流程。
-
-本次已部署：[公開網站](https://fanny-liu-tcssh.github.io/banksy-interactive-gallery/)、[儲存庫](https://github.com/Fanny-Liu-TCSSH/banksy-interactive-gallery)。設定為 main → /(root)。線上資源、全螢幕與本機選圖已實測，遠端儲存庫確認不含照片。
+公開展示範圍依專案擁有者本次最新指示更新。逐張來源與權利狀態如實記錄於 docs/IMAGE_RIGHTS.md 和 public-image-records.json。

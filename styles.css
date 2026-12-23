@@ -8,5 +8,6 @@
 @media print{.topbar,.section-nav,footer,button,.hero-art,.gallery{display:none!important}body,main,.panel{background:#fff;color:#111}main{padding:0;max-width:none}.zh{color:#444}.table-wrap{overflow:visible}th,td{border-color:#aaa;color:#111}a{color:#111}.split,.process{display:block}.panel{break-inside:avoid}}
 #art-viewer:fullscreen{width:100vw;height:100dvh;max-width:none;max-height:none;overflow:auto;background:#191b1c;color:var(--ink)}
 .teacher-mode .stage-tabs button,.teacher-mode .art-reading .controls-row button{font-size:24px}
+@media(max-width:700px){.hero-art{order:-1}}
 
 button:disabled{opacity:.45;cursor:not-allowed}button:disabled:hover{background:transparent}

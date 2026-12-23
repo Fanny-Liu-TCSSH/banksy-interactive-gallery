@@ -2,7 +2,7 @@
 
 | 操作 | 步驟 |
 | --- | --- |
-| 先準備圖片 | 本機 index.html 已接本機圖層；公開網站按 Load my photos 選原始 Banksy 資料夾 |
+| 先準備圖片 | 公開網站已自動載入展場照片，直接開啟即可上課；不需選取本機資料夾 |
 | 四階段 | Observe 只列畫面問題 → Interpret 提出證據 → Reveal 讀背景與詞彙 → Discuss 表態與解釋 |
 | 投影 | Teacher mode 開啟單件作品；正文至少 24px；方向鍵換作品；F 全螢幕；Esc 關閉 |
 | 隱藏答案 | 按 Hide analysis 或切換作品回到 Observe；中文背景也只在 Reveal 顯示 |

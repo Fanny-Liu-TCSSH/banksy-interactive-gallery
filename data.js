@@ -80,7 +80,7 @@ window.BANKSY = (() => {
   function add(id,title,year,location,tags,files,kind,observe,interpret,background,discuss,zh,refs,extra={}){
     works.push({id,title,year,location,themes:tags,files,kind,observe,interpret,background,discuss,zh,refs,
       image:null,sourceUrl:sources[refs[0]||'official'].url,imageCredit:'Teacher-supplied exhibition photograph; photographer credit pending confirmation.',
-      license:'Local classroom use requested by teacher. Public distribution permission not confirmed. Artwork and photograph rights are separate.',
+      license:'Copyrights remain with their respective owners. See public-image-records.json for photograph-specific sources and the project owner’s public-display instruction.',
       publicApproved:false,status:'Background checked; photographed object not authenticated',
       vocab:vocabByTheme[tags[0]]||['evidence','interpretation','contrast'],...extra});
   }
@@ -347,6 +347,6 @@ window.BANKSY = (() => {
     ['33.jpg',['show-me-monet'],'Show Me the Monet composition; exact displayed object unverified','Exhibited framed work or reproduction'],
     ['34.jpg',['ballet'],'Altered ballet-class scene; title / attribution pending','Attribution pending'],
     ['35.jpg',['napalm'],'Napalm image; same motif as 2.jpg, one gallery record','Exhibited work or reproduction']
-  ].map(([file,works,note,kind])=>({file,works,note,kind,photographer:'Teacher-provided; credit confirmation pending',source:'Teacher’s local Banksy folder',license:'Local classroom use only in this project; public permission unconfirmed',publicApproved:false}));
+  ].map(([file,works,note,kind])=>({file,works,note,kind,photographer:'Teacher-provided; photographer name not separately supplied',source:'Teacher’s supplied Banksy folder',license:'Public display explicitly requested by the project owner on 2026-12-23. Copyrights retained. No Creative Commons licence or independent rights clearance is asserted.',publicApproved:false,publicationAuthorizedByOwner:true}));
   return {sources,themes,vocabulary,works,timeline,stories,photoMap,reviewed:'2026-12-23',edition:'B1–B2 · L09 · Independent teaching resource'};
 })();

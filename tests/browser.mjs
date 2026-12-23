@@ -5,11 +5,11 @@ import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const review=path.join(root,'review');await fs.mkdir(review,{recursive:true});
-const servers=[spawn(process.execPath,['scripts/serve.mjs'],{cwd:root,windowsHide:true}),spawn(process.execPath,['scripts/serve.mjs','--public'],{cwd:root,windowsHide:true})];
+const servers=[spawn(process.execPath,['scripts/serve.mjs'],{cwd:root,windowsHide:true,env:{...process.env,PORT:'4175'}}),spawn(process.execPath,['scripts/serve.mjs','--public'],{cwd:root,windowsHide:true,env:{...process.env,PORT:'4176'}})];
 const browser=await chromium.launch({headless:true,channel:process.env.PLAYWRIGHT_CHANNEL||'msedge'});
 const checks=[],errors=[];
-const base='http://127.0.0.1:4173/banksy-interactive-gallery/';
-const pub='http://127.0.0.1:4174/banksy-interactive-gallery/';
+const base='http://127.0.0.1:4175/banksy-interactive-gallery/';
+const pub='http://127.0.0.1:4176/banksy-interactive-gallery/';
 async function ready(url){for(let i=0;i<30;i++){try{if((await fetch(url)).ok)return}catch{}await new Promise(r=>setTimeout(r,200))}throw Error('Server not ready: '+url)}
 function pass(label){checks.push(label);console.log('PASS '+label)}
 async function go(page,room){await page.goto(base+'#'+room);await page.waitForSelector('main h1')}
@@ -97,14 +97,18 @@ try{
   await mobile.setViewportSize({width:320,height:740});expect(await mobile.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'320px gallery overflow').toBe(true);
   pass('All 11 rooms at 390px without horizontal overflow; touch drawing');
   const p=await browser.newPage({viewport:{width:1440,height:1000}}),requests=[];p.on('request',r=>requests.push(r.url()));p.on('pageerror',e=>errors.push(e.message));
-  await p.goto(pub);expect(await p.locator('main img').count()).toBe(0);expect(requests.some(x=>/\.(jpg|jpeg|png|svg|webp)(\?|$)/i.test(x))).toBe(false);
+  await p.goto(pub);expect(await p.locator('main img').count()).toBeGreaterThan(20);
   expect(await p.evaluate(()=>Object.keys(window.BANKSY_LOCAL).length)).toBe(0);
-  await p.locator('#photo-input').setInputFiles(path.resolve(root,'../Banksy'));
-  await expect(p.locator('.hero-art img')).toBeVisible();expect(await p.locator('.hero-art img').getAttribute('src')).toMatch(/^blob:/);
+  await expect(p.locator('#import-photos')).not.toBeVisible();
+  await expect(p.locator('.hero-art img')).toBeVisible();expect(await p.locator('.hero-art img').getAttribute('src')).toBe('images/exhibition/18.jpg');
   await expect.poll(()=>p.locator('.hero-art img').evaluate(e=>e.naturalWidth>1000)).toBe(true);
-  expect(requests.some(x=>x.startsWith('http')&&!x.startsWith('http://127.0.0.1:4174/'))).toBe(false);
+  expect(requests.some(x=>x.startsWith('http')&&!x.startsWith(new URL(pub).origin+'/'))).toBe(false);
+  expect(requests.some(x=>x.startsWith('file:')||x.startsWith('blob:'))).toBe(false);
   await p.locator('[data-open="love-is-in-the-air"]').first().click();await p.locator('[data-stage="2"]').first().click();await expect(p.locator('.stage-body')).toContainText('2003');
-  pass('Public build contains no photos; local import uses blob URLs and makes no remote upload');
+  await p.locator('#next-art').click();await expect(p.locator('#art-title')).toContainText('Napalm');await expect(p.locator('.art-visual img')).toBeVisible();await p.locator('#close-art').click();
+  await p.screenshot({path:path.join(review,'public-automatic-desktop.png')});
+  await mobile.setViewportSize({width:390,height:844});await mobile.goto(pub);await expect.poll(()=>mobile.locator('.hero-art img').evaluate(e=>e.naturalWidth>1000)).toBe(true);expect(await mobile.locator('.hero-art').evaluate(e=>e.getBoundingClientRect().top<innerHeight)).toBe(true);await mobile.screenshot({path:path.join(review,'public-automatic-mobile.png')});
+  pass('Public photographs load automatically on desktop and mobile, with no file selection or local computer paths');
   const filePage=await browser.newPage();filePage.on('pageerror',e=>errors.push(e.message));await filePage.goto(pathToFileURL(path.join(root,'index.html')).href);await expect(filePage.locator('.hero-art img')).toBeVisible();
   pass('Local index.html also works through file:// without a backend');
   expect(errors).toEqual([]);pass('No significant browser console or JavaScript errors');
