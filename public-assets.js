@@ -1,6 +1,6 @@
 /* Owner-authorised exhibition photographs. See public-image-records.json for source and rights records. */
 window.BANKSY_PUBLIC = {
-  "version": "2026-12-23-public-photos",
+  "version": "2026-12-23-zh-Hant",
   "images": {
     "1.jpg": "images/exhibition/1.jpg",
     "2.jpg": "images/exhibition/2.jpg",
@@ -40,10 +40,10 @@ window.BANKSY_PUBLIC = {
   },
   "authorization": {
     "date": "2026-12-23",
-    "scope": "Public display of the supplied exhibition photographs on the project GitHub repository and GitHub Pages teaching gallery",
+    "scope": "於本專案公開儲存庫與教學網站展示教師提供的展場照片",
     "instruction": "我要 GitHub Pages 公開網站打開就能直接看到 Banksy 作品照片，不是只有本機版，也不要手動載入照片。請直接修改並重新部署。",
-    "authorizedBy": "Project owner / teacher",
-    "rightsNote": "Publication was explicitly requested by the project owner. This records the owner’s instruction; it is not a Creative Commons licence or independent verification of every underlying artwork or photographer right. Copyrights remain with their respective owners."
+    "authorizedBy": "專案擁有者／教師",
+    "rightsNote": "依專案擁有者明確指示公開展示。這是發布要求的紀錄，不等同獨立驗證全部攝影與藝術作品權利，也不宣稱額外第三方授權。原權利人權利保留。"
   },
   "records": [
     {
@@ -59,12 +59,12 @@ window.BANKSY_PUBLIC = {
         "The Mild Mild West",
         "Girl with Balloon"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/1.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：1.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "2.jpg",
@@ -81,12 +81,12 @@ window.BANKSY_PUBLIC = {
         "Flying Copper",
         "Peckham Rock"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/2.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：2.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "3.jpg",
@@ -101,12 +101,12 @@ window.BANKSY_PUBLIC = {
         "Peckham Rock",
         "West Bank Murals"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/3.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：3.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "4.jpg",
@@ -119,12 +119,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "One Nation Under CCTV"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/4.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：4.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "5.jpg",
@@ -133,12 +133,12 @@ window.BANKSY_PUBLIC = {
       "bytes": 691683,
       "workIds": [],
       "workTitles": [],
-      "source": "Teacher-supplied exhibition photograph: Banksy/5.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：5.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "6.jpg",
@@ -153,12 +153,12 @@ window.BANKSY_PUBLIC = {
         "Mobile Lovers",
         "Dismaland"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/6.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：6.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "7.jpg",
@@ -167,12 +167,12 @@ window.BANKSY_PUBLIC = {
       "bytes": 655087,
       "workIds": [],
       "workTitles": [],
-      "source": "Teacher-supplied exhibition photograph: Banksy/7.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：7.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "8.jpg",
@@ -181,12 +181,12 @@ window.BANKSY_PUBLIC = {
       "bytes": 688865,
       "workIds": [],
       "workTitles": [],
-      "source": "Teacher-supplied exhibition photograph: Banksy/8.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：8.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel; some details unreadable",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板；部分細節不清楚",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "9.jpg",
@@ -195,12 +195,12 @@ window.BANKSY_PUBLIC = {
       "bytes": 613251,
       "workIds": [],
       "workTitles": [],
-      "source": "Teacher-supplied exhibition photograph: Banksy/9.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：9.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel; retained as context",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板；保留作背景資料",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "10.jpg",
@@ -209,12 +209,12 @@ window.BANKSY_PUBLIC = {
       "bytes": 638482,
       "workIds": [],
       "workTitles": [],
-      "source": "Teacher-supplied exhibition photograph: Banksy/10.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：10.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel; retained as context",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板；保留作背景資料",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "11.jpg",
@@ -229,12 +229,12 @@ window.BANKSY_PUBLIC = {
         "Valentine’s Day Mural",
         "If You Don’t Mask, You Don’t Get"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/11.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：11.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "12.jpg",
@@ -247,12 +247,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Ukraine Murals"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/12.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：12.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "13.jpg",
@@ -261,12 +261,12 @@ window.BANKSY_PUBLIC = {
       "bytes": 551064,
       "workIds": [],
       "workTitles": [],
-      "source": "Teacher-supplied exhibition photograph: Banksy/13.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：13.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel; exact object statuses unverified",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板；物件身分未確認",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "14.jpg",
@@ -275,12 +275,12 @@ window.BANKSY_PUBLIC = {
       "bytes": 581552,
       "workIds": [],
       "workTitles": [],
-      "source": "Teacher-supplied exhibition photograph: Banksy/14.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：14.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel; retained as context",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板；保留作背景資料",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "15.jpg",
@@ -289,12 +289,12 @@ window.BANKSY_PUBLIC = {
       "bytes": 506650,
       "workIds": [],
       "workTitles": [],
-      "source": "Teacher-supplied exhibition photograph: Banksy/15.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：15.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel; not expanded into unverified works",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板；未擴充為未查證作品",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "16.jpg",
@@ -309,12 +309,12 @@ window.BANKSY_PUBLIC = {
         "Judge Beating a Protester",
         "Children Gazing Up at the Sky"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/16.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：16.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "17.jpg",
@@ -343,12 +343,12 @@ window.BANKSY_PUBLIC = {
         "Rhinoceros",
         "Gorilla and Other Animals"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/17.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：17.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Series overview panel",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "系列總覽展板",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "18.jpg",
@@ -361,12 +361,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Love Is in the Air"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/18.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：18.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibited framed work or reproduction",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場框裱作品或複製品",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "19.jpg",
@@ -379,12 +379,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Banksy™ Clock"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/19.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：19.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibited object; authenticity not confirmed",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場物件；真偽未確認",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "20.jpg",
@@ -395,14 +395,14 @@ window.BANKSY_PUBLIC = {
         "street-child"
       ],
       "workTitles": [
-        "Raised-Hand Child — exhibition installation"
+        "Raised-Hand Child（展場裝置）"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/20.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：20.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibition presentation",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場呈現",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "22.jpg",
@@ -415,12 +415,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Devolved Parliament"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/22.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：22.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibited framed work or reproduction",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場框裱作品或複製品",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "23.jpg",
@@ -433,12 +433,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Laugh Now"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/23.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：23.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibited framed work or reproduction",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場框裱作品或複製品",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "24.jpg",
@@ -451,12 +451,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Monkey Guns"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/24.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：24.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Photo-label identification only",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "僅確認照片標牌",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "25.jpg",
@@ -469,12 +469,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Pregnant Monkey"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/25.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：25.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Photo-label identification only",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "僅確認照片標牌",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "26.jpg",
@@ -487,12 +487,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Toxic Mary"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/26.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：26.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibited framed work or reproduction",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場框裱作品或複製品",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "27.jpg",
@@ -505,12 +505,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Stop and Search"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/27.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：27.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Photo-label identification only",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "僅確認照片標牌",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "28.jpg",
@@ -523,12 +523,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Heavy Weaponry (On Multi-Coloured Background)"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/28.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：28.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibited framed work or reproduction",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場框裱作品或複製品",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "29.jpg",
@@ -539,14 +539,14 @@ window.BANKSY_PUBLIC = {
         "bust-installation"
       ],
       "workTitles": [
-        "Pixelated Bust — identification pending"
+        "Pixelated Bust（名稱待確認）"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/29.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：29.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Installation identification pending",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "裝置身分待確認",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "30.jpg",
@@ -559,12 +559,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "I Fought the Law and I Won"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/30.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：30.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Photo-label identification only",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "僅確認照片標牌",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "31.jpg",
@@ -575,14 +575,14 @@ window.BANKSY_PUBLIC = {
         "bird-grenade"
       ],
       "workTitles": [
-        "Bird and Grenade — identification pending"
+        "Bird and Grenade（名稱待確認）"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/31.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：31.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Attribution pending",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "作者歸屬待確認",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "32.jpg",
@@ -595,12 +595,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Sunflowers from Petrol Station"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/32.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：32.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Photo-label identification only",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "僅確認照片標牌",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "33.jpg",
@@ -613,12 +613,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Show Me the Monet"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/33.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：33.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibited framed work or reproduction",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場框裱作品或複製品",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "34.jpg",
@@ -629,14 +629,14 @@ window.BANKSY_PUBLIC = {
         "ballet"
       ],
       "workTitles": [
-        "Ballet Scene with Masked Figures — identification pending"
+        "Ballet Scene with Masked Figures（名稱待確認）"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/34.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：34.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Attribution pending",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "作者歸屬待確認",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     },
     {
       "file": "35.jpg",
@@ -649,12 +649,12 @@ window.BANKSY_PUBLIC = {
       "workTitles": [
         "Napalm (Can’t Beat That Feeling)"
       ],
-      "source": "Teacher-supplied exhibition photograph: Banksy/35.jpg",
-      "photographer": "Teacher supplied; photographer name not separately provided",
+      "source": "教師提供的展場照片：35.jpg",
+      "photographer": "教師提供；未另提供攝影者姓名",
       "publicationAuthorizedByOwner": true,
-      "independentRightsClearance": "Not independently established; no third-party licence is asserted",
-      "artworkStatus": "Exhibited work or reproduction",
-      "transform": "Full frame, camera orientation corrected, proportional reduction to 2000px longest edge; no crop, filter or redraw"
+      "independentRightsClearance": "未獨立建立完整權利查證，不宣稱額外第三方授權",
+      "artworkStatus": "展場作品或複製品",
+      "transform": "保留完整畫面，依相機方位轉正並等比例縮至長邊2000像素；未裁切、加濾鏡或重繪"
     }
   ]
 };

@@ -1,10 +1,10 @@
-# GitHub Pages 公開照片版
+# 公開網站部署說明
 
-公開網站：[BANKSY — Art or Vandalism?](https://fanny-liu-tcssh.github.io/banksy-interactive-gallery/)。儲存庫：[banksy-interactive-gallery](https://github.com/Fanny-Liu-TCSSH/banksy-interactive-gallery)。Pages 來源為 main → /(root)。
+公開網站：[班克斯互動展覽](https://fanny-liu-tcssh.github.io/banksy-interactive-gallery/)。儲存庫：[展覽程式碼](https://github.com/Fanny-Liu-TCSSH/banksy-interactive-gallery)。部署來源為主分支根目錄。
 
 目前公開版本包含 34 張展場照片。一般使用者開啟網站即會自動載入，不需要任何本機檔案、伺服器或選檔步驟。圖片從網站自身 images/exhibition 路徑載入。
 
-1. 修改 data.js、app.js 或 styles.css。圖片資料保存在 public-image-records.json 與 public-assets.js。
+1. 修改data.js、zh-Hant.js、app.js或styles.css。中文教材保存在zh-Hant.js；公開建置會輸出完整中文資料。圖片資料保存在public-image-records.json與public-assets.js。
 2. 執行 npm run build；建置程序只複製明確列出的程式、教材及 34 張照片，並逐張驗證雜湊與公開展示紀錄。
 3. 執行 npm test 及需要的瀏覽器檢查。
 4. 執行 node scripts/stage-publish.mjs，將公開包放入 .publish。

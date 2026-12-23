@@ -1,16 +1,17 @@
 {
   "edition": "public-with-photographs",
-  "version": "2026-12-23-public-photos",
+  "version": "2026-12-23-zh-Hant",
+  "language": "zh-Hant",
   "imageCount": 34,
   "teacherImages": 34,
   "unauthorizedImages": 0,
   "originalCameraFilesPublished": false,
   "publicationAuthorization": {
     "date": "2026-12-23",
-    "scope": "Public display of the supplied exhibition photographs on the project GitHub repository and GitHub Pages teaching gallery",
+    "scope": "於本專案公開儲存庫與教學網站展示教師提供的展場照片",
     "instruction": "我要 GitHub Pages 公開網站打開就能直接看到 Banksy 作品照片，不是只有本機版，也不要手動載入照片。請直接修改並重新部署。",
-    "authorizedBy": "Project owner / teacher",
-    "rightsNote": "Publication was explicitly requested by the project owner. This records the owner’s instruction; it is not a Creative Commons licence or independent verification of every underlying artwork or photographer right. Copyrights remain with their respective owners."
+    "authorizedBy": "專案擁有者／教師",
+    "rightsNote": "依專案擁有者明確指示公開展示。這是發布要求的紀錄，不等同獨立驗證全部攝影與藝術作品權利，也不宣稱額外第三方授權。原權利人權利保留。"
   },
   "photoRecords": "public-image-records.json",
   "imageHashes": {
@@ -53,6 +54,7 @@
     "index.html",
     "styles.css",
     "data.js",
+    "zh-Hant.js",
     "app.js",
     "public-assets.js",
     "public-image-records.json",

@@ -1,56 +1,57 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#171819">
   <link rel="icon" href="data:,">
-  <meta name="description" content="An independent Banksy gallery for learning English through art. Observe, interpret, reveal and discuss.">
-  <title>BANKSY — Art or Vandalism?</title>
-  <meta name="gallery-release" content="2026-12-23-public-photos">
-  <link rel="stylesheet" href="styles.css?v=public-photos">
-  <script src="data.js?v=public-photos" defer></script>
-  <script src="public-assets.js?v=public-photos" defer></script>
-  <script src="local-assets.js?v=public-photos" defer></script>
-  <script src="app.js?v=public-photos" defer></script>
+  <meta name="description" content="以真實展場照片探索班克斯作品，透過觀察、解讀、揭曉與討論思考藝術與公共空間。">
+  <title>班克斯互動展覽｜藝術，還是破壞？</title>
+  <meta name="gallery-release" content="2026-12-23-zh-Hant-1">
+  <link rel="stylesheet" href="styles.css?v=zh-Hant-1">
+  <script src="data.js?v=zh-Hant-1" defer></script>
+  <script src="public-assets.js?v=zh-Hant-1" defer></script>
+  <script src="zh-Hant.js?v=zh-Hant-1" defer></script>
+  <script src="local-assets.js?v=zh-Hant-1" defer></script>
+  <script src="app.js?v=zh-Hant-1" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to exhibition</a>
+  <a class="skip-link" href="#main">直接前往展覽</a>
   <header class="topbar">
-    <a class="wordmark" href="#gallery" aria-label="Banksy home">BANKSY<span class="red-square" aria-hidden="true"></span></a>
-    <span class="edition">AN INDEPENDENT LEARNING EXHIBITION</span>
+    <a class="wordmark" href="#gallery" aria-label="返回作品展示牆">班克斯<span class="red-square" aria-hidden="true"></span></a>
+    <span class="edition">獨立教學互動展覽</span>
     <div class="utilities">
-      <button id="language" aria-pressed="false">繁中輔助</button>
-      <button id="teacher" aria-pressed="false">Teacher mode</button>
-      <button id="import-photos">Load my photos</button>
+      <button id="language" aria-pressed="false">操作指南</button>
+      <button id="teacher" aria-pressed="false">教師投影</button>
+      <button id="import-photos">選用其他照片</button>
       <input id="photo-input" type="file" accept="image/*" multiple webkitdirectory hidden>
     </div>
   </header>
-  <nav class="section-nav" aria-label="Exhibition rooms" id="nav"></nav>
+  <nav class="section-nav" aria-label="展覽分區" id="nav"></nav>
   <main id="main" tabindex="-1"></main>
   <footer>
-    <span>BANKSY — BEYOND THE WALL / L09 ENGLISH LAB</span>
-    <p>Independent teaching resource. Not affiliated with or endorsed by Banksy or Pest Control Office. Artwork rights remain with their owners. <a href="#sources">Sources & image records</a></p>
+    <span>班克斯互動展覽｜從街頭走進課堂</span>
+    <p>獨立教學資源，與藝術家或其事務所無隸屬或背書關係；作品權利屬原權利人。 <a href="#sources">資料來源與照片紀錄</a></p>
     <span id="asset-status" role="status"></span>
   </footer>
   <dialog id="art-dialog" aria-labelledby="art-title">
     <div id="art-viewer">
     <div class="dialog-toolbar">
-      <span class="eyebrow">ART DETECTIVE</span>
+      <span class="eyebrow">作品偵探</span>
       <div class="toolbar-actions">
-        <button id="prev-art" aria-label="Previous artwork">← Previous</button>
-        <button id="next-art" aria-label="Next artwork">Next →</button>
-        <button id="fullscreen">Fullscreen · F</button>
-        <button id="close-art" aria-label="Close artwork">Close · Esc</button>
+        <button id="prev-art" aria-label="上一件作品">← 上一件</button>
+        <button id="next-art" aria-label="下一件作品">下一件 →</button>
+        <button id="fullscreen">全螢幕</button>
+        <button id="close-art" aria-label="關閉作品">關閉</button>
       </div>
     </div>
     <div id="art-content"></div>
     </div>
   </dialog>
-  <dialog id="zoom-dialog" aria-label="Enlarged exhibition photograph">
-    <button id="close-zoom">Close enlarged photo · Esc</button>
+  <dialog id="zoom-dialog" aria-label="放大的展場照片">
+    <button id="close-zoom">關閉放大照片</button>
     <img id="zoom-image" alt="">
-    <p>Full photograph. Original proportions preserved; no artwork has been redrawn.</p>
+    <p>完整展場照片，保留原始比例，未重新繪製藝術作品。</p>
   </dialog>
   <div class="toast" id="toast" role="status" hidden></div>
 </body>

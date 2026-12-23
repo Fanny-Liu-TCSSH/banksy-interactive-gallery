@@ -22,7 +22,7 @@ if(!hasGit){const existing=optional('gh',['repo','view',repository,'--json','nam
 run('git',['add','--','.']);run('git',['add','-f','--','local-assets.js']);
 const staged=run('git',['diff','--cached','--name-only']);
 for(const name of staged.split('\n').filter(Boolean))if(!allowed.has(name))throw Error('Unreviewed staged file: '+name);
-if(staged)run('git',['commit','-m',hasGit?'Publish exhibition photographs for automatic GitHub Pages viewing':'Build Banksy learning gallery with owner-authorised photographs']);
+if(staged)run('git',['commit','-m',hasGit?'Translate gallery interface and teaching content into Traditional Chinese':'Build Banksy learning gallery with owner-authorised photographs']);
 if(!hasGit){run('gh',['repo','create',repository,'--public','--description','Independent B1-B2 Banksy teaching gallery with exhibition photographs.','--source','.','--remote','origin','--push'])}else run('git',['push','origin','main']);
 let pages=optional('gh',['api',`repos/${repository}/pages`]);
 if(pages.status!==0)pages={stdout:run('gh',['api','--method','POST',`repos/${repository}/pages`,'-f','source[branch]=main','-f','source[path]=/']),status:0};

@@ -1,20 +1,21 @@
-# 上課操作
+# 上課操作指南
 
-| 操作 | 步驟 |
+| 操作 | 使用方式 |
 | --- | --- |
-| 先準備圖片 | 公開網站已自動載入展場照片，直接開啟即可上課；不需選取本機資料夾 |
-| 四階段 | Observe 只列畫面問題 → Interpret 提出證據 → Reveal 讀背景與詞彙 → Discuss 表態與解釋 |
-| 投影 | Teacher mode 開啟單件作品；正文至少 24px；方向鍵換作品；F 全螢幕；Esc 關閉 |
-| 隱藏答案 | 按 Hide analysis 或切換作品回到 Observe；中文背景也只在 Reveal 顯示 |
-| 中文輔助 | 右上方繁中輔助切換；不取代英文觀察與討論 |
-| 比較任務 | Make Peace, Not War 以選單挑兩件不同作品，先填句型，再揭曉背景 |
-| 故事 | 先選預測才啟用 Reveal；展板可能透露結果，因此揭曉前改用明確標示的場景描述，教師亦可指定不洩題照片 |
-| 聽說 | 小組每人 30 秒；下一位先重述，再補一項細節；Read aloud 可用瀏覽器語音，聲音可用性視裝置而定 |
-| 投票與筆記 | 只保留目前瀏覽器資料，不能視為全班即時統計；Download my notes 匯出 Markdown |
-| 畫板 | 線條／噴漆、標語、清除、復原、下載 PNG；切換展區前先下載 |
+| 作品照片 | 直接開啟公開網址即可自動顯示，不需選檔 |
+| 四階段探索 | 先觀察細節，再提出解讀；選擇揭曉後閱讀背景，最後討論立場 |
+| 教師投影 | 單件作品顯示；正文至少24像素；方向鍵切換，按F鍵切換全螢幕，退出鍵關閉 |
+| 隱藏背景 | 按「隱藏背景，回到觀察」，或切換作品 |
+| 雙作品比較 | 從選單選擇兩件不同作品，先記錄細節，再揭曉背景 |
+| 藝術故事 | 先選預測才可揭曉；會透露結果的展板照片安排在揭曉後 |
+| 聽說活動 | 每人發言30秒；同伴先重述，再補充細節或回應；可使用中文朗讀功能 |
+| 投票與筆記 | 只儲存在目前瀏覽器，不是全班統計；可下載學習筆記 |
+| 原創畫板 | 噴漆、線條、標語、復原、清除與下載；切換展區前先下載 |
 
-50 分鐘流程、分組角色、設備與 0–2 分規準見網站 Teacher’s Desk。反戰 Napalm 圖像涉及兒童受苦，可由教師決定是否使用。
+網站說明均為繁體中文，作品名稱保留原文。教師仍可依需求請學生用英文回答。照片內原有展板與畫作文字保留原貌，不更動真實作品照片。
 
-建議作答例：The flowers may stand for peace, whereas the throwing pose suggests conflict. Banksy contrasts care with force to call attention to violence. This is one interpretation, because we still need to consider the setting.
+50分鐘流程、四人分工、所需器材與每項0至2分的規準，見網站「教師教學桌」。評量重點為證據、表達、推理與互動，不以學生是否同意教師決定分數。
 
-課文待確認處理例：Flower Power is a photograph by Bernie Boston. It shows a peaceful gesture, but it is not a Banksy artwork. We cannot use it as a confirmed answer to the textbook question.
+示例：花朵可能象徵和平，然而投擲姿勢讓人想到衝突。作品透過關懷與力量的反差使人注意到暴力。這只是一種解讀，還需要考慮所在地點。
+
+課文查證示例：《Flower Power》是伯尼・波士頓的歷史照片，不是班克斯作品；題材相似，不足以確認它就是課文原指圖像。
