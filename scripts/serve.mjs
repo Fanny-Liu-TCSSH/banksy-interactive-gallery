@@ -1,0 +1,10 @@
+import http from 'node:http';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const project=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const isPublic=process.argv.includes('--public');
+const root=isPublic?path.join(project,'_site'):project;
+const port=Number(process.env.PORT||(isPublic?4174:4173));
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.md':'text/plain; charset=utf-8','.csv':'text/csv; charset=utf-8','.jpg':'image/jpeg','.png':'image/png'};
+http.createServer(async(req,res)=>{try{let name=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(name.startsWith('/banksy-interactive-gallery/'))name=name.slice('/banksy-interactive-gallery'.length);if(name.endsWith('/'))name+='index.html';const file=path.resolve(root,'.'+name);if(!file.startsWith(root+path.sep)){res.writeHead(403);res.end();return}const data=await fs.readFile(file);res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream','Cache-Control':'no-store'});res.end(data)}catch{res.writeHead(404);res.end('File not found')}}).listen(port,'127.0.0.1',()=>console.log(`${isPublic?'Public export':'Local classroom'}: http://127.0.0.1:${port}/banksy-interactive-gallery/`));

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171819">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="An independent Banksy gallery for learning English through art. Observe, interpret, reveal and discuss.">
+  <title>BANKSY — Art or Vandalism?</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="local-assets.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to exhibition</a>
+  <header class="topbar">
+    <a class="wordmark" href="#gallery" aria-label="Banksy home">BANKSY<span class="red-square" aria-hidden="true"></span></a>
+    <span class="edition">AN INDEPENDENT LEARNING EXHIBITION</span>
+    <div class="utilities">
+      <button id="language" aria-pressed="false">繁中輔助</button>
+      <button id="teacher" aria-pressed="false">Teacher mode</button>
+      <button id="import-photos">Load my photos</button>
+      <input id="photo-input" type="file" accept="image/*" multiple webkitdirectory hidden>
+    </div>
+  </header>
+  <nav class="section-nav" aria-label="Exhibition rooms" id="nav"></nav>
+  <main id="main" tabindex="-1"></main>
+  <footer>
+    <span>BANKSY — BEYOND THE WALL / L09 ENGLISH LAB</span>
+    <p>Independent teaching resource. Not affiliated with or endorsed by Banksy or Pest Control Office. Artwork rights remain with their owners. <a href="#sources">Sources & image records</a></p>
+    <span id="asset-status" role="status"></span>
+  </footer>
+  <dialog id="art-dialog" aria-labelledby="art-title">
+    <div id="art-viewer">
+    <div class="dialog-toolbar">
+      <span class="eyebrow">ART DETECTIVE</span>
+      <div class="toolbar-actions">
+        <button id="prev-art" aria-label="Previous artwork">← Previous</button>
+        <button id="next-art" aria-label="Next artwork">Next →</button>
+        <button id="fullscreen">Fullscreen · F</button>
+        <button id="close-art" aria-label="Close artwork">Close · Esc</button>
+      </div>
+    </div>
+    <div id="art-content"></div>
+    </div>
+  </dialog>
+  <dialog id="zoom-dialog" aria-label="Enlarged exhibition photograph">
+    <button id="close-zoom">Close enlarged photo · Esc</button>
+    <img id="zoom-image" alt="">
+    <p>Full photograph. Original proportions preserved; no artwork has been redrawn.</p>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

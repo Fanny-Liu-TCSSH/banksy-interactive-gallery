@@ -1,0 +1,33 @@
+{
+  "edition": "public",
+  "artworkImages": 0,
+  "teacherImages": 0,
+  "unapprovedImages": 0,
+  "files": [
+    "index.html",
+    "styles.css",
+    "data.js",
+    "app.js",
+    "README.md",
+    "package.json",
+    ".gitignore",
+    "scripts/build.mjs",
+    "scripts/serve.mjs",
+    "scripts/prepare-local.ps1",
+    "scripts/inventory.mjs",
+    "scripts/check-links.mjs",
+    "scripts/audit-local.mjs",
+    "scripts/stage-publish.mjs",
+    "tests/data.test.mjs",
+    "tests/browser.mjs",
+    "docs/PHOTO_MAP.csv",
+    "docs/IMAGE_RIGHTS.md",
+    "docs/RESEARCH.md",
+    "docs/DEPLOYMENT.md",
+    "docs/TEACHER_GUIDE.md",
+    "docs/TEST_REPORT.md",
+    "local-assets.js",
+    ".nojekyll",
+    "release-manifest.json"
+  ]
+}
