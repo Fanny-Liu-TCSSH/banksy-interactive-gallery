@@ -12,7 +12,7 @@
 | 手機 | 390×844 檢查全部 11 個展區無頁面橫向溢出；320×740 圖庫亦通過；觸控畫板可作畫 |
 | 公開輸出 | 僅允許清單文字檔，零照片、零向量模擬作品、空白本機圖片 manifest；子目錄路徑通過 |
 | 外部來源 | 45 個 URL 自動 HEAD 檢查：33 個正常回應，0 個 404；12 個為 403、自動存取限制或連線未完成，不宣稱全部可由自動工具開啟 |
-| 部署後線上檢查 | 待本次 GitHub Pages 部署後補記 |
+| 部署後線上檢查 | 已通過：GitHub Pages 首頁、CSS／JS／CSV／驗收文件皆 HTTP 200；線上全螢幕成功；選取本機照片後正常顯示，0 張照片上傳、0 個 JavaScript 錯誤；遠端儲存庫樹確認零圖片檔 |
 
 瀏覽器 15 組驗收：
 
@@ -35,3 +35,5 @@
 限制：未人工逐一開啟所有外部來源頁；部分網站限制自動存取。沒有將來源可閱讀視為照片可轉載。語音朗讀依瀏覽器與作業系統語音而定，未評測全部聲音。手機測試為觸控模擬，未涵蓋所有實體手機、Safari 或投影設備。待確認的作品身分、版本與課文原圖仍保留待確認，不屬於程式測試可認證的事項。
 
 可重跑：先 npm run build，再 npm test；有原始教師照片與 Playwright／Edge 時可 npm run test:e2e。本機詳細 JSON 與截圖留在 review，未包含於公開輸出。
+
+公開網站：[BANKSY — Art or Vandalism?](https://fanny-liu-tcssh.github.io/banksy-interactive-gallery/)。程式碼：[GitHub repository](https://github.com/Fanny-Liu-TCSSH/banksy-interactive-gallery)。Pages 來源為 main 分支根目錄。線上讀取到 49 個作品／研究條目（含待確認項目與 9 件動物作品）、5 個故事與 12 個時間軸節點。公開包為 25 個允許清單文字檔，照片總數為零。

@@ -13,3 +13,5 @@
 若權利將來確認，不直接把本機資料夾複製到公開儲存庫。先更新授權紀錄，逐件檢視權利範圍，再修改有審查的公開圖片建置流程。
 
 本機照片不在公開版，因此網站上的 Load my photos 是教師開課步驟，並不是圖片上傳授權流程。
+
+本次已部署：[公開網站](https://fanny-liu-tcssh.github.io/banksy-interactive-gallery/)、[儲存庫](https://github.com/Fanny-Liu-TCSSH/banksy-interactive-gallery)。設定為 main → /(root)。線上資源、全螢幕與本機選圖已實測，遠端儲存庫確認不含照片。
