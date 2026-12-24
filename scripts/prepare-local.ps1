@@ -10,12 +10,18 @@ $hashes=@()
 $codec=[Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object { $_.MimeType -eq 'image/jpeg' }
 $parameters=New-Object Drawing.Imaging.EncoderParameters 1
 $parameters.Param[0]=New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality),([long]88)
-for($n=1;$n -le 35;$n++){
- $name="$n.jpg"
- $source=Join-Path $sourceRoot $name
+$inputs=@(1..35 | ForEach-Object { [PSCustomObject]@{file="$_.jpg";source="$_.jpg"} })
+$inputs+=@('12-2','18-2','23-2','24-2','25-2','26-2','27-2','28-2','30-2','31-2','32-2','33-2','4-2','4-3','6-2') | ForEach-Object { [PSCustomObject]@{file="$_.jpg";source=if($_ -eq '12-2'){'12-2 Ukraine murals.jpg'}else{"$_.jpg"}} }
+$inputs+=@([PSCustomObject]@{file='girl-with-balloon.jpg';source='Girl with balloon.jpg'},[PSCustomObject]@{file='love-is-in-the-bin.jpg';source='Love is in the bin.jpg'},[PSCustomObject]@{file='flower-in-gun-reference.jpg';source='Flower in Gun Banksy.png'})
+foreach($item in $inputs){
+ $name=$item.file
+ $source=Join-Path $sourceRoot $item.source
  if(-not(Test-Path -LiteralPath $source)){continue}
- $hashes+=[PSCustomObject]@{file=$name;sha256=(Get-FileHash -LiteralPath $source -Algorithm SHA256).Hash;publicApproved='false'}
- if($n -eq 21){continue}
+ $hashes+=[PSCustomObject]@{file=$name;source=$item.source;sha256=(Get-FileHash -LiteralPath $source -Algorithm SHA256).Hash;publicApproved='false'}
+ if($name -eq '21.jpg'){continue}
+ $map[$name]="images/local/$name"
+ # Existing full-frame derivatives remain unchanged; only new inputs are prepared.
+ if(Test-Path -LiteralPath (Join-Path $dest $name)){continue}
  $im=[Drawing.Image]::FromFile($source)
  # Respect the camera's EXIF orientation, keeping the entire photograph.
  try{$orientation=[BitConverter]::ToUInt16($im.GetPropertyItem(274).Value,0)}catch{$orientation=1}
@@ -34,4 +40,4 @@ if($map.Contains('19.jpg')){$map['21.jpg']=$map['19.jpg']}
 $json=ConvertTo-Json -InputObject $map -Depth 3
 [IO.File]::WriteAllText((Join-Path $projectRoot 'local-assets.js'),"/* LOCAL CLASSROOM ONLY. Not included in public build. */`nwindow.BANKSY_LOCAL = $json;`n",[Text.UTF8Encoding]::new($false))
 $hashes | Export-Csv -LiteralPath (Join-Path $projectRoot 'docs/PHOTO_HASHES.csv') -NoTypeInformation -Encoding utf8
-Write-Output "Local manifest ready. 34 unique complete-frame photos maximum; source files unchanged."
+Write-Output "Local manifest ready. 52 distinct photographs and supplied images; original source files unchanged."

@@ -1,3 +1,4 @@
+<!-- 最新版本：2026-12-24-photo-captions；52張圖像、15張聚焦裁剪版、原34張完整照片保留。 -->
 # 公開網站部署說明
 
 公開網站：[班克斯互動展覽](https://fanny-liu-tcssh.github.io/banksy-interactive-gallery/)。儲存庫：[展覽程式碼](https://github.com/Fanny-Liu-TCSSH/banksy-interactive-gallery)。部署來源為主分支根目錄。
@@ -14,3 +15,8 @@
 所有資源皆為相對路徑；.nojekyll 會一併發布。local-assets.js 在公開包中仍是空物件，公開照片改由 public-assets.js 提供。沒有包含教師電腦的絕對路徑，亦沒有把 images/local、相機原檔、review 或其他既有專案一起上傳。
 
 公開展示範圍依專案擁有者本次最新指示更新。逐張來源與權利狀態如實記錄於 docs/IMAGE_RIGHTS.md 和 public-image-records.json。
+
+
+## 2026年12月24日照片與中文展板更新
+
+本次公開版本為2026-12-24-photo-captions，共52張圖像。建置僅匯出明確清單中的檔案；每張照片均比對檔案雜湊。15張裁剪版保留對應原始照片，補充圖片另記攝影出處與版本待確認。原始資料夾不改寫。部署目標維持原有主分支根目錄。

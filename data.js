@@ -225,6 +225,41 @@ window.BANKSY = {
       "title": "展覽參考網站：本次無法存取",
       "url": "https://www.banksylimitless.co.uk/banksy-limitless-london",
       "type": "查證資料；來源性質與限制見研究紀錄"
+    },
+    "wallPiece": {
+      "title": "出版社：《牆與作品》版本與出版年",
+      "url": "https://www.penguin.co.uk/books/388765/wall-and-piece-by-banksy/9781844137879",
+      "type": "出版社書目"
+    },
+    "webby": {
+      "title": "威比獎官方：2014年年度人物",
+      "url": "https://www.webbyawards.com/press/press-releases/banksy-named-webby-person-of-the-year/",
+      "type": "獎項主辦單位"
+    },
+    "time100": {
+      "title": "《時代》：2010年百大影響力人物中的班克斯",
+      "url": "https://time.com/collections/the-2010-time-100/7374652/banksy/",
+      "type": "原始刊物"
+    },
+    "glasgow": {
+      "title": "格拉斯哥機構年報：2023年6月至8月的模板回顧展",
+      "url": "https://www.glasgowlife.org.uk/media/zkvd0v0a/20240827-glasgow-life-annual-review-2023-24.pdf",
+      "type": "展覽機構年報"
+    },
+    "cardinal": {
+      "title": "利物浦博物館年報：《Cardinal Sin》的藝術家出借紀錄",
+      "url": "https://assets.publishing.service.gov.uk/media/5a7cd3a9ed915d63cc65d110/0762.pdf",
+      "type": "博物館機構年報"
+    },
+    "laughHistory": {
+      "title": "藝廊作品紀錄：《Laugh Now》早期壁畫與2003年版畫",
+      "url": "https://www.optimacontemporary.com/artists/banksy/laugh-now",
+      "type": "藝廊作品資料"
+    },
+    "flowerReference": {
+      "title": "拍賣彙整：男孩與士兵圖像被列為仿作的紀錄",
+      "url": "https://www.mutualart.com/Artwork/Boy-Soldier/C987CD8581952070884D7DAB49B02699",
+      "type": "次級拍賣彙整；無法確證原始作者"
     }
   },
   "themes": [
@@ -397,12 +432,13 @@ window.BANKSY = {
         "value"
       ],
       "files": [
+        "girl-with-balloon.jpg",
         "1.jpg"
       ],
-      "kind": "壁畫圖像／展場展板",
+      "kind": "教師補充圖像／版本待確認",
       "observe": "女孩正伸手碰觸什麼？氣球是飄向她，還是逐漸遠離她？",
       "interpret": "心形氣球可能象徵希望、愛或失落。哪個畫面細節支持你的解讀？",
-      "background": "這個圖像於2002年出現在倫敦街頭，之後發展出多種版畫與其他版本。紅色心形氣球與小女孩之間留有距離，可引出不同解讀。照片拍到的是展場時間軸，並非原始壁畫。",
+      "background": "《Girl with Balloon》圖像於2002年出現在倫敦街頭，之後發展出多種版畫與其他版本。紅色心形氣球與女孩之間的距離，可引出希望、失落或主動放手等不同解讀。此處採用教師補充圖片，攝影來源與所拍物件版本未確認，不宣稱是2002年原始壁畫照片。",
       "discuss": "如果女孩是在主動放手，而不是失去氣球，你對作品的看法會改變嗎？",
       "zh": "此圖像於 2002 年出現在倫敦街頭，後有版畫等版本。心形可讓人聯想到希望、愛或失落；照片是展板，並非原牆。",
       "refs": [
@@ -419,7 +455,7 @@ window.BANKSY = {
         "stereotype",
         "interpretation"
       ],
-      "contextOnly": true,
+      "contextOnly": false,
       "artist": "班克斯"
     },
     {
@@ -432,6 +468,7 @@ window.BANKSY = {
         "humanity"
       ],
       "files": [
+        "18-2.jpg",
         "18.jpg"
       ],
       "kind": "展場框裱版本；版次待確認",
@@ -604,8 +641,10 @@ window.BANKSY = {
         "value",
         "consumer"
       ],
-      "files": [],
-      "kind": "拍賣過程中改變的畫布作品",
+      "files": [
+        "love-is-in-the-bin.jpg"
+      ],
+      "kind": "教師補充圖像／所拍物件待確認",
       "observe": "想像一幅即將拍賣的框裱畫。畫框可能藏著什麼？",
       "interpret": "作品受到損壞後，價值可能改變嗎？先提出預測。",
       "background": "2018年10月5日，一幅《Girl with Balloon》拍出後，部分畫布通過藏在畫框裡的碎紙機。作品並未完全銷毀，改名為《Love Is in the Bin》，並於2021年再次拍賣。",
@@ -674,6 +713,7 @@ window.BANKSY = {
         "social"
       ],
       "files": [
+        "6-2.jpg",
         "6.jpg"
       ],
       "kind": "展場生涯時間軸",
@@ -740,9 +780,7 @@ window.BANKSY = {
         "technology",
         "power"
       ],
-      "files": [
-        "4.jpg"
-      ],
+      "files": [],
       "kind": "展板／年代資料存在差異",
       "observe": "誰在觀看誰？畫面附近是否還有真正的監視器？",
       "interpret": "作品所在地點如何改變這則關於監控的訊息？",
@@ -887,7 +925,7 @@ window.BANKSY = {
         "value"
       ],
       "files": [
-        "6.jpg"
+        "8.jpg"
       ],
       "kind": "短期群展／裝置脈絡",
       "observe": "哪些設施讓你想到主題樂園？哪些細節卻破壞了「快樂」的承諾？",
@@ -989,6 +1027,7 @@ window.BANKSY = {
         "power"
       ],
       "files": [
+        "28-2.jpg",
         "28.jpg"
       ],
       "kind": "展場多彩版本；確切物件待確認",
@@ -1058,6 +1097,7 @@ window.BANKSY = {
         "consumer"
       ],
       "files": [
+        "26-2.jpg",
         "26.jpg"
       ],
       "kind": "展場版畫類物件；版次待確認",
@@ -1305,6 +1345,7 @@ window.BANKSY = {
         "humanity"
       ],
       "files": [
+        "12-2.jpg",
         "12.jpg"
       ],
       "kind": "七幅場域壁畫／展板",
@@ -1406,6 +1447,7 @@ window.BANKSY = {
         "social"
       ],
       "files": [
+        "23-2.jpg",
         "23.jpg"
       ],
       "kind": "展場物件／作者歸屬或版次待確認",
@@ -1440,6 +1482,7 @@ window.BANKSY = {
         "power"
       ],
       "files": [
+        "24-2.jpg",
         "24.jpg"
       ],
       "kind": "展場物件／作者歸屬或版次待確認",
@@ -1475,6 +1518,7 @@ window.BANKSY = {
         "consumer"
       ],
       "files": [
+        "25-2.jpg",
         "25.jpg"
       ],
       "kind": "展場物件／作者歸屬或版次待確認",
@@ -1509,6 +1553,7 @@ window.BANKSY = {
         "power"
       ],
       "files": [
+        "27-2.jpg",
         "27.jpg"
       ],
       "kind": "展場物件／作者歸屬或版次待確認",
@@ -1537,8 +1582,8 @@ window.BANKSY = {
     },
     {
       "id": "bust-installation",
-      "title": "Pixelated Bust（名稱待確認）",
-      "year": "待確認",
+      "title": "Cardinal Sin",
+      "year": "2011年作品；展品製作年待確認",
       "location": "教師拍攝的展場",
       "themes": [
         "value"
@@ -1546,27 +1591,27 @@ window.BANKSY = {
       "files": [
         "29.jpg"
       ],
-      "kind": "展場物件／作者歸屬或版次待確認",
+      "kind": "展場胸像；原件或複製品待確認",
       "observe": "傳統胸像的臉部發生什麼變化？",
       "interpret": "藝術家為什麼可能遮住一張臉的一部分？",
-      "background": "照片記錄一個臉部呈像素化效果的胸像裝置。本次無法確實辨讀其標牌；即使外觀近似已知作品，題名、作者與原件身分仍列待確認。",
+      "background": "照片標牌可辨為《Cardinal Sin》及2011年。利物浦博物館2011至2012年年報確認，班克斯曾出借同名的像素化臉孔胸像給沃克美術館，與傳統作品並置展示。這份紀錄能支持同名作品背景，仍不能證明本照片中的展品就是該原件；原件或複製品身分保留待確認。",
       "discuss": "當物件身分不確定時，美術館應該如何說明？",
       "zh": "像素化胸像的標牌未能確實辨讀；不逕自認定作品名稱、作者或原件身分。",
       "refs": [
-        "official"
+        "cardinal"
       ],
       "image": null,
-      "sourceUrl": "https://www.banksy.co.uk/",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/media/5a7cd3a9ed915d63cc65d110/0762.pdf",
       "imageCredit": "教師提供的展場照片；原作者與攝影者權利保留。",
       "license": "依專案擁有者明確指示於本教學網站公開展示。照片來源、使用紀錄與作品查證狀態另列於來源頁，不宣稱官方背書或額外授權。",
       "publicApproved": false,
-      "status": "僅確認照片標牌；目錄與物件仍待查證",
+      "status": "展標名稱已辨識；所拍物件未認證",
       "vocab": [
         "auction",
         "value",
         "evidence"
       ],
-      "artist": "作者歸屬待確認",
+      "artist": "班克斯（同名作品背景）；所拍物件待確認",
       "provisional": true
     },
     {
@@ -1578,6 +1623,7 @@ window.BANKSY = {
         "power"
       ],
       "files": [
+        "30-2.jpg",
         "30.jpg"
       ],
       "kind": "展場物件／作者歸屬或版次待確認",
@@ -1613,6 +1659,7 @@ window.BANKSY = {
         "peace"
       ],
       "files": [
+        "31-2.jpg",
         "31.jpg"
       ],
       "kind": "展場物件／作者歸屬或版次待確認",
@@ -1648,6 +1695,7 @@ window.BANKSY = {
         "environment"
       ],
       "files": [
+        "32-2.jpg",
         "32.jpg"
       ],
       "kind": "展場物件／作者歸屬或版次待確認",
@@ -1682,6 +1730,7 @@ window.BANKSY = {
         "consumer"
       ],
       "files": [
+        "33-2.jpg",
         "33.jpg"
       ],
       "kind": "展場物件／作者歸屬或版次待確認",
@@ -2136,7 +2185,7 @@ window.BANKSY = {
       "background": "一名小女孩伸手朝向心形氣球。",
       "importance": "簡單的街頭圖像發展出多種後續版本。",
       "source": "tour",
-      "file": "1.jpg"
+      "file": "girl-with-balloon.jpg"
     },
     {
       "year": "2005年",
@@ -2208,7 +2257,7 @@ window.BANKSY = {
       "background": "框裱畫在拍賣後局部被碎紙機切開。",
       "importance": "事件把損壞、表演與市場價值轉成新的藝術故事。",
       "source": "bin",
-      "file": null
+      "file": "love-is-in-the-bin.jpg"
     },
     {
       "year": "2022年",
@@ -2217,7 +2266,7 @@ window.BANKSY = {
       "background": "七幅壁畫出現在受到戰爭破壞的地點。",
       "importance": "廢墟中的日常動作，讓觀眾注意到平民生活。",
       "source": "ukraine",
-      "file": "12.jpg"
+      "file": "12-2.jpg"
     }
   ],
   "stories": [
@@ -2249,7 +2298,7 @@ window.BANKSY = {
       "label": "拍賣與現場行動",
       "work": "girl-with-balloon",
       "file": null,
-      "afterFile": null,
+      "afterFile": "love-is-in-the-bin.jpg",
       "observe": "想像《Girl with Balloon》出現在拍賣場。觀察畫框：你預期它只是裝飾，還是可能有別的功能？",
       "prediction": "最後一次出價之後，可能發生什麼事？",
       "options": [
@@ -2263,7 +2312,8 @@ window.BANKSY = {
       "refs": [
         "bin",
         "bin2021"
-      ]
+      ],
+      "beforeFile": "girl-with-balloon.jpg"
     },
     {
       "id": "museum",
@@ -2337,13 +2387,24 @@ window.BANKSY = {
         "mild-mild-west",
         "girl-with-balloon"
       ],
-      "note": "早期生涯時間軸；未見消防員紀念碑。",
+      "note": "早期生涯與倫敦街頭；這是後來製作的生涯展板，並非原始牆面的現場照片；展板上的「第一次」等說法仍須對照作品與展覽紀錄。",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "早期生涯與倫敦街頭",
+        "text": "展板介紹班克斯從1990年代布里斯托街頭藝術圈出發，並展示1999年的《The Mild Mild West》：泰迪熊面對鎮暴警察。旁邊列出早期展覽，以及2002年的《Girl with Balloon》，小女孩伸手朝向心形氣球。",
+        "correction": "這是後來製作的生涯展板，並非原始牆面的現場照片；展板上的「第一次」等說法仍須對照作品與展覽紀錄。",
+        "refs": [
+          "bristol",
+          "mild",
+          "tour"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "2.jpg",
@@ -2352,13 +2413,24 @@ window.BANKSY = {
         "flying-copper",
         "peckham-rock"
       ],
-      "note": "2002至2005年展板，包含數個作品圖像。",
+      "note": "2002至2005年：改寫熟悉的圖像；《Napalm》版畫年代有2004年的拍賣目錄支持。展板稱《Peckham Rock》成為永久典藏，但館方2018年標牌寫的是藝術家出借，不應混為一談。",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2002至2005年：改寫熟悉的圖像",
+        "text": "展板中的《Pulp Fiction》把電影人物手中的槍換成香蕉；《Napalm》將戰爭中受苦的女孩與商業吉祥物並置。另有邱吉爾肖像、戴安娜造型的仿鈔、帶翅膀的警察，以及藝術家把作品放進博物館的行動。",
+        "correction": "《Napalm》版畫年代有2004年的拍賣目錄支持。展板稱《Peckham Rock》成為永久典藏，但館方2018年標牌寫的是藝術家出借，不應混為一談。",
+        "refs": [
+          "napalm",
+          "rock",
+          "tour"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "3.jpg",
@@ -2366,95 +2438,181 @@ window.BANKSY = {
         "peckham-rock",
         "west-bank-murals"
       ],
-      "note": "《Peckham Rock》、約旦河西岸與2004年資料；與2.jpg有內容重疊。",
+      "note": "2005年：博物館、購物車與隔離牆；《Peckham Rock》於2005年未經許可被放入大英博物館；「永久典藏」的展板說法不能直接採用。隔離牆作品應同時觀察實體牆面與圖像。",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2005年：博物館、購物車與隔離牆",
+        "text": "一塊仿古石頭畫著人物、動物與購物車，讓看似史前的圖像突然出現現代消費物件。下方展示約旦河西岸隔離牆圖像，以及倫敦改作油畫展的背景；右側也可見仿鈔與紐約博物館行動。",
+        "correction": "《Peckham Rock》於2005年未經許可被放入大英博物館；「永久典藏」的展板說法不能直接採用。隔離牆作品應同時觀察實體牆面與圖像。",
+        "refs": [
+          "rock",
+          "westbank",
+          "tour"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "4.jpg",
-      "works": [
-        "one-nation-under-cctv"
-      ],
-      "note": "2006至2008年時間軸；監視器作品年份在來源間有差異。",
+      "works": [],
+      "note": "2006至2008年電話亭、女僕、展覽與作品集展板；未見可對應監視器壁畫的圖像。",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "4-2.jpg",
+      "caption": {
+        "title": "2006至2008年：電話亭、女僕與模板藝術節",
+        "text": "右側介紹2006年被改造成受傷模樣的紅色電話亭、把牆面當作布簾掀起的女僕圖像，以及洛杉磯倉庫展覽。左側介紹作品集與2008年倫敦模板藝術節：藝術家在共同空間創作，須尊重別人的圖像。",
+        "correction": "展板把《牆與作品》列在2007年；出版社列出2005年精裝版與2006年平裝版，因此不能把2007年當作首版出版年。本照片沒有清楚呈現《One Nation Under CCTV》，不作為該作的對應圖。",
+        "refs": [
+          "wallPiece",
+          "tour"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "5.jpg",
       "works": [],
-      "note": "2009年博物館展覽與2010年紀錄片；奧斯卡紀錄須修正為入圍。",
+      "note": "2009至2011年：博物館、電影與氣候訊息；電影於2011年入圍奧斯卡最佳紀錄長片，沒有得獎；當年得獎片為《金融風暴》。入選《時代》百大影響力人物是在2010年。照片的水線效果不等於氣候變遷的測量證據。",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2009至2011年：博物館、電影與氣候訊息",
+        "text": "2009年的布里斯托博物館展把班克斯作品放進既有典藏之間，使日常食品與傳統陳列產生反差。2010年紀錄片《從禮品店出門》以街頭藝術與藝術市場為背景；運河圖像則用看似浸水的句子製造反諷。下方還可見戴粉紅面罩的大猩猩與持蠟筆彈藥的孩子。",
+        "correction": "電影於2011年入圍奧斯卡最佳紀錄長片，沒有得獎；當年得獎片為《金融風暴》。入選《時代》百大影響力人物是在2010年。照片的水線效果不等於氣候變遷的測量證據。",
+        "refs": [
+          "bristol",
+          "oscars",
+          "time100",
+          "climate",
+          "crayon"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "6.jpg",
       "works": [
-        "mobile-lovers",
-        "dismaland"
+        "mobile-lovers"
       ],
-      "note": "2014至2015年時間軸；未能確實辨識獨立美人魚照片。",
+      "note": "2013至2014年：紐約計畫與手機戀人；《Mobile Lovers》於2014年出現在布里斯托，後續售款支援地方青年俱樂部。威比獎官方也確認，班克斯於2014年獲年度人物，表揚紐約計畫與網路傳播的結合。",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "6-2.jpg",
+      "caption": {
+        "title": "2013至2014年：紐約計畫與手機戀人",
+        "text": "中央展板整理2013年在紐約進行的一個月街頭計畫，作品出現在牆面、車輛與街道物件上，並透過網路持續傳播。左側《Mobile Lovers》畫出相擁卻各看手機的兩個人，形成身體接近、注意力分散的反差。",
+        "correction": "《Mobile Lovers》於2014年出現在布里斯托，後續售款支援地方青年俱樂部。威比獎官方也確認，班克斯於2014年獲年度人物，表揚紐約計畫與網路傳播的結合。",
+        "refs": [
+          "lovers",
+          "sale",
+          "webby"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "7.jpg",
       "works": [],
-      "note": "2011至2013年時間軸，包含紐約販售攤位。",
+      "note": "2011至2013年：美術館與60美元攤位；60美元攤位是紐約街頭駐地計畫的一部分。它能引導討論：不知道作者時，我們如何判斷作品？名氣、來源證據與價格之間又有什麼關係？",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2011至2013年：美術館與60美元攤位",
+        "text": "右側介紹洛杉磯街頭藝術展與2012年倫敦奧運前後的圖像。左側記錄2013年紐約路邊攤位：一名長者販售每幅60美元的簽名作品，許多路人並未辨識作者。",
+        "correction": "60美元攤位是紐約街頭駐地計畫的一部分。它能引導討論：不知道作者時，我們如何判斷作品？名氣、來源證據與價格之間又有什麼關係？",
+        "refs": [
+          "sale",
+          "saleVideo",
+          "tour"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "8.jpg",
-      "works": [],
-      "note": "2015至2018年展板，包含旅館、英國脫歐與其他場景；部分小字不清楚。",
+      "works": [
+        "dismaland"
+      ],
+      "note": "2015年：加薩影像與主題樂園的反差；展板文字提出「休閒語言與戰爭現實」的對比，可作為觀察角度；對作品寓意仍可提出不同解讀。這張照片不是《Dismaland》各裝置的獨立現場攝影。",
       "kind": "展場展板；部分細節不清楚",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2015年：加薩影像與主題樂園的反差",
+        "text": "中央展板描述班克斯以仿旅遊宣傳的影片語氣，對照加薩受損房屋與居民處境。左側可見《Dismaland》的展場拼圖；右側是手機戀人的局部。這些材料都把看似熟悉或輕鬆的形式，放進令人不安的背景。",
+        "correction": "展板文字提出「休閒語言與戰爭現實」的對比，可作為觀察角度；對作品寓意仍可提出不同解讀。這張照片不是《Dismaland》各裝置的獨立現場攝影。",
+        "refs": [
+          "dismaland",
+          "mermaid",
+          "westbank"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "9.jpg",
       "works": [],
-      "note": "2017年英國脫歐展板。",
+      "note": "2017年：被敲落的一顆星；畫面可引導討論「局部改變如何影響整體」。這是展板對政治事件的整理，並非原作身分或展品真偽的證明。",
       "kind": "展場展板；保留作背景資料",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2017年：被敲落的一顆星",
+        "text": "展板以歐盟旗幟與工人的圖像介紹英國脫歐議題。一名工人站在梯子上，敲向圓環中的一顆星；裂痕讓整個標誌看起來受到影響。",
+        "correction": "畫面可引導討論「局部改變如何影響整體」。這是展板對政治事件的整理，並非原作身分或展品真偽的證明。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "10.jpg",
       "works": [],
-      "note": "2016年《悲慘世界》相關展板。",
+      "note": "2016年：難民處境與催淚煙；以上為展板可辨識內容的中文改寫；藝術家對事件的批評、具體事件調查與觀眾的作品詮釋應分開看待。",
       "kind": "展場展板；保留作背景資料",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2016年：難民處境與催淚煙",
+        "text": "展板介紹《Les Misérables》圖像：女孩的臉與法國旗幟旁出現煙霧和催淚彈。熟悉的文化符號被放進難民議題，讓觀眾注意到弱勢者遭遇與公共權力。",
+        "correction": "以上為展板可辨識內容的中文改寫；藝術家對事件的批評、具體事件調查與觀眾的作品詮釋應分開看待。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "11.jpg",
@@ -2462,59 +2620,106 @@ window.BANKSY = {
         "valentines-day",
         "mask"
       ],
-      "note": "2020年布里斯托花朵與地鐵老鼠作品。",
+      "note": "2020年：花朵彈弓與地鐵防疫塗鴉；2020年花朵彈弓壁畫與2023年冷凍櫃作品是不同創作。地鐵作品依反塗鴉規範遭清除；交通局支持戴口罩訊息，不能說成因反對防疫而清除。",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2020年：花朵彈弓與地鐵防疫塗鴉",
+        "text": "上半部介紹布里斯托情人節壁畫：女孩用彈弓射出紅色花朵。下半部記錄2020年7月倫敦地鐵車廂中的老鼠圖像與防疫訊息，結合口罩、噴漆和公共交通空間。",
+        "correction": "2020年花朵彈弓壁畫與2023年冷凍櫃作品是不同創作。地鐵作品依反塗鴉規範遭清除；交通局支持戴口罩訊息，不能說成因反對防疫而清除。",
+        "refs": [
+          "valentine",
+          "mask"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "12.jpg",
       "works": [
         "ukraine"
       ],
-      "note": "2022年烏克蘭圖像；不沿用邊緣未查證的獎項文字。",
+      "note": "2022年：烏克蘭廢墟中的日常動作；班克斯於2022年確認在烏克蘭創作七幅壁畫；這張拼圖呈現其中部分圖像，不能把六格照片誤算成整個系列只有六件。韌性、童年或權力反轉是可討論的解讀。",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "12-2.jpg",
+      "caption": {
+        "title": "2022年：烏克蘭廢墟中的日常動作",
+        "text": "展板展示戰爭受損建築上的壁畫：孩子玩耍、人物洗澡、體操與柔道動作，都與破損牆面形成反差。現成的水泥障礙物、裂縫與廢墟成為畫面的一部分。",
+        "correction": "班克斯於2022年確認在烏克蘭創作七幅壁畫；這張拼圖呈現其中部分圖像，不能把六格照片誤算成整個系列只有六件。韌性、童年或權力反轉是可討論的解讀。",
+        "refs": [
+          "ukraine"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "13.jpg",
       "works": [],
-      "note": "2023年情人節冰櫃與拆除房屋圖像；不同於2020年彈弓壁畫。",
+      "note": "2023年：情人節冷凍櫃與被打開的窗；這是展板背景整理，不代表展場展示的物件就是原作。冷凍櫃作品常被放在家庭暴力議題下討論；它與2020年布里斯托的彈弓女孩不同。",
       "kind": "展場展板；物件身分未確認",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2023年：情人節冷凍櫃與被打開的窗",
+        "text": "上方《Valentine’s Day Mascara》以婦女圖像、露出的雙腿和真實冷凍櫃組合場景，展板將它與2023年馬蓋特的情人節創作相連。下方《Morning Is Broken》畫出孩子與貓，讓農舍封住的窗看似重新打開。",
+        "correction": "這是展板背景整理，不代表展場展示的物件就是原作。冷凍櫃作品常被放在家庭暴力議題下討論；它與2020年布里斯托的彈弓女孩不同。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "14.jpg",
       "works": [],
-      "note": "2023年展覽與停止標誌相關展板。",
+      "note": "2023年：模板回顧展與路牌上的無人機；格拉斯哥機構年報確認展覽於2023年6月至8月舉辦；展板內文寫成8月開幕不準確。下方圖像的「停止戰爭」是展板詮釋，不應當作唯一官方作品題名。",
       "kind": "展場展板；保留作背景資料",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2023年：模板回顧展與路牌上的無人機",
+        "text": "展板介紹格拉斯哥現代美術館的模板回顧展，包含工作桌、模板與藝術家創作痕跡；下方可見在停止路牌上加入無人機的圖像，把交通規則的符號帶入戰爭議題。",
+        "correction": "格拉斯哥機構年報確認展覽於2023年6月至8月舉辦；展板內文寫成8月開幕不準確。下方圖像的「停止戰爭」是展板詮釋，不應當作唯一官方作品題名。",
+        "refs": [
+          "glasgow"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "15.jpg",
       "works": [],
-      "note": "2024年母子與2025年燈塔展板；不擴充為未查證的新條目。",
+      "note": "2024至2025年：母子圖像與街道燈塔；年份與名稱為照片中展板的記載；本次未獨立確認所有細節。把燈塔理解為希望是展板提供的解讀，並非唯一答案。",
       "kind": "展場展板；未擴充為未查證作品",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2024至2025年：母子圖像與街道燈塔",
+        "text": "上方展板介紹重新處理的聖母與孩子圖像，題為《Madonna with Child》。下方《Lighthouse》利用街道防撞柱及牆上的形狀，把日常物件轉成看似燈塔的場景；文字大意是「我想成為你曾在我身上看見的樣子」。",
+        "correction": "年份與名稱為照片中展板的記載；本次未獨立確認所有細節。把燈塔理解為希望是展板提供的解讀，並非唯一答案。",
+        "refs": [
+          "official"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "16.jpg",
@@ -2522,13 +2727,24 @@ window.BANKSY = {
         "judge-protester",
         "children-sky"
       ],
-      "note": "法官壁畫及仰望天空的孩子；展板2026年應修正為2025年12月。",
+      "note": "2025年：法官與仰望天空的孩子；下方展板標2026年，但貝斯沃特皇后馬廄街圖像於2025年12月已有報導；網站採2025年12月。不同地點的相似圖像，不能一律當作藝術家已確認。",
       "kind": "展場展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2025年：法官與仰望天空的孩子",
+        "text": "上方《Judge Beating a Protester》描繪法官持槌揮向倒地人物，讓司法服裝與暴力動作形成反差。下方《Children Gazing Up at the Sky》畫出躺著向上看的孩子，將觀看方向與街頭環境放在一起。",
+        "correction": "下方展板標2026年，但貝斯沃特皇后馬廄街圖像於2025年12月已有報導；網站採2025年12月。不同地點的相似圖像，不能一律當作藝術家已確認。",
+        "refs": [
+          "judge",
+          "children",
+          "childrenContext"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "17.jpg",
@@ -2543,52 +2759,91 @@ window.BANKSY = {
         "animal-rhino",
         "animal-gorilla"
       ],
-      "note": "2024年九件動物系列總覽；是展板內的小幅重現，不是九張原地作品照片。",
+      "note": "2024年：倫敦九日動物系列；作品於2024年8月5日至13日逐日公布，藝術家沒有替每件作品公布唯一寓意。「動物王國」是教學展區名稱；這張是系列總覽展板，不是九件原作各自的獨立照片。",
       "kind": "系列總覽展板",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "2024年：倫敦九日動物系列",
+        "text": "展板把九件動物圖像合在一起：山羊、大象、猴子、狼、鵜鶘、貓、食人魚、犀牛與大猩猩。牠們分別結合牆緣、封窗、橋樑、衛星天線、店招、看板、警察崗亭、汽車與動物園鐵捲門。",
+        "correction": "作品於2024年8月5日至13日逐日公布，藝術家沒有替每件作品公布唯一寓意。「動物王國」是教學展區名稱；這張是系列總覽展板，不是九件原作各自的獨立照片。",
+        "refs": [
+          "animals",
+          "animalList",
+          "zoo",
+          "piranhas"
+        ]
+      },
+      "captionBasis": "依照片中可辨識的展板改寫，並附查證修正。"
     },
     {
       "file": "18.jpg",
       "works": [
         "love-is-in-the-air"
       ],
-      "note": "《Love Is in the Air》紅色背景框裱版本；版次與真偽未確認。",
+      "note": "花束取代武器；這張拍到紅底框裱展品，不能僅憑展標認定它就是2003年原始壁畫或經認證原件。人物是準備投擲花束的成年人，並非把花放入士兵槍口的男孩。",
       "kind": "展場框裱作品或複製品",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "18-2.jpg",
+      "caption": {
+        "title": "花束取代武器",
+        "text": "展標把《Love Is in the Air》連結到2003年圖像，也稱它為《Flower Thrower》。人物做出用力投擲的姿勢，手中卻是花束，使衝突動作與和平象徵出現在同一畫面。",
+        "correction": "這張拍到紅底框裱展品，不能僅憑展標認定它就是2003年原始壁畫或經認證原件。人物是準備投擲花束的成年人，並非把花放入士兵槍口的男孩。",
+        "refs": [
+          "westbank"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "19.jpg",
       "works": [
         "banksy-clock"
       ],
-      "note": "老鼠時鐘；與21.jpg為完全相同檔案。",
+      "note": "時鐘裡的老鼠；照片未提供足以辨讀的展標；此處為圖像觀察與已記錄作品背景的補充，不冒充展板逐字翻譯。時鐘版次與真偽待確認；19.jpg與21.jpg為相同檔案。",
       "kind": "展場物件；真偽未確認",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "時鐘裡的老鼠",
+        "text": "照片呈現圓形鐘面、指針和奔跑姿態的老鼠，把日常計時物件與街頭藝術常見的動物圖像結合。可以思考：老鼠像在逃跑、工作，還是在原地循環？",
+        "correction": "照片未提供足以辨讀的展標；此處為圖像觀察與已記錄作品背景的補充，不冒充展板逐字翻譯。時鐘版次與真偽待確認；19.jpg與21.jpg為相同檔案。",
+        "refs": [
+          "clock",
+          "clockGDP"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "20.jpg",
       "works": [
         "street-child"
       ],
-      "note": "大型牆面孩子圖像；題名與原街頭版本關係待確認。",
+      "note": "舉手孩子的展場牆面；照片沒有可確實辨讀的題名與作者展標；作品名稱、作者歸屬及與原始壁畫的關係仍待確認，不把外觀相似當成認證。",
       "kind": "展場呈現",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "舉手孩子的展場牆面",
+        "text": "孩子舉起手臂，黑白人物與粉紅色牆面痕跡相互對照。觀察手勢、表情及人物與周圍建築的關係，再提出可能意義。",
+        "correction": "照片沒有可確實辨讀的題名與作者展標；作品名稱、作者歸屬及與原始壁畫的關係仍待確認，不把外觀相似當成認證。",
+        "refs": []
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "21.jpg",
@@ -2601,192 +2856,767 @@ window.BANKSY = {
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "時鐘裡的老鼠",
+        "text": "照片呈現圓形鐘面、指針和奔跑姿態的老鼠，把日常計時物件與街頭藝術常見的動物圖像結合。可以思考：老鼠像在逃跑、工作，還是在原地循環？",
+        "correction": "照片未提供足以辨讀的展標；此處為圖像觀察與已記錄作品背景的補充，不冒充展板逐字翻譯。時鐘版次與真偽待確認；19.jpg與21.jpg為相同檔案。",
+        "refs": [
+          "clock",
+          "clockGDP"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "22.jpg",
       "works": [
         "devolved-parliament"
       ],
-      "note": "框裱議會場景；原件或複製品未確認。",
+      "note": "國會裡的黑猩猩；原畫後續曾被修改。照片中的框裱展品是否為原作或複製品未確認；展板提及的拍賣紀錄只應放回當時的年份理解，不代表今天仍為最高價格。",
       "kind": "展場框裱作品或複製品",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "國會裡的黑猩猩",
+        "text": "《Devolved Parliament》的展標將圖像連結到2009年：英國下議院的議事空間由黑猩猩佔據，使莊嚴制度與動物形象形成諷刺反差。",
+        "correction": "原畫後續曾被修改。照片中的框裱展品是否為原作或複製品未確認；展板提及的拍賣紀錄只應放回當時的年份理解，不代表今天仍為最高價格。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "23.jpg",
       "works": [
         "laugh-now"
       ],
-      "note": "《Laugh Now》圖像；版畫版次未確認。",
+      "note": "告示牌上的權力預告；須區分2002年布萊頓壁畫圖像與2003年版畫；原照片展標列2003年，不能用它代表所有版本的創作年。這件展品的版次待確認。",
       "kind": "展場框裱作品或複製品",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "23-2.jpg",
+      "caption": {
+        "title": "告示牌上的權力預告",
+        "text": "《Laugh Now》的告示大意是：「現在儘管笑吧，總有一天會由我們掌權。」展標把垂首的猴子連結到受壓迫者與韌性，讓看似弱勢的角色發出警告。",
+        "correction": "須區分2002年布萊頓壁畫圖像與2003年版畫；原照片展標列2003年，不能用它代表所有版本的創作年。這件展品的版次待確認。",
+        "refs": [
+          "laughHistory"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "24.jpg",
       "works": [
         "monkey-guns"
       ],
-      "note": "標牌寫《Monkey Guns》，年代列2003年；目錄對應待確認。",
+      "note": "拿槍的猴子；目前只確認照片標牌與可見圖像，尚未獨立對應藝術家目錄、年代及所拍物件真偽。展標的解讀是討論起點，不是唯一答案。",
       "kind": "僅確認照片標牌",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "24-2.jpg",
+      "caption": {
+        "title": "拿槍的猴子",
+        "text": "原照片展標題為《Monkey Guns》，列2003年。猴子雙手持槍的姿態，將動物形象與人類暴力並置；展標解讀為對權力落入不當使用者手中的諷刺。",
+        "correction": "目前只確認照片標牌與可見圖像，尚未獨立對應藝術家目錄、年代及所拍物件真偽。展標的解讀是討論起點，不是唯一答案。",
+        "refs": []
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "25.jpg",
       "works": [
         "pregnant-monkey"
       ],
-      "note": "標牌寫《Pregnant Monkey》，年代列2006年；確切物件待確認。",
+      "note": "孕婦姿態與猴子面孔；以上是可辨識展標的中文整理；宣傳圖像、後續印刷品與照片中的實際展品須分開，版次及原件身分未確認。",
       "kind": "僅確認照片標牌",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "25-2.jpg",
+      "caption": {
+        "title": "孕婦姿態與猴子面孔",
+        "text": "原照片展標題為《Pregnant Monkey》，列2006年，並連結到洛杉磯展覽宣傳。圖像以孕婦肖像姿態配上猴子面孔與香菸，展標由此討論名人文化、媒體凝視及身體被商品化。",
+        "correction": "以上是可辨識展標的中文整理；宣傳圖像、後續印刷品與照片中的實際展品須分開，版次及原件身分未確認。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "26.jpg",
       "works": [
         "toxic-mary"
       ],
-      "note": "《Toxic Mary》：區分2003年圖像與2004年版畫。",
+      "note": "熟悉的母子圖像，異常的奶瓶；應區分2003年圖像脈絡與拍賣目錄記錄的2004年網版印刷版本。不能只看展標就把這件物品認定為2003年原件。",
       "kind": "展場框裱作品或複製品",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "26-2.jpg",
+      "caption": {
+        "title": "熟悉的母子圖像，異常的奶瓶",
+        "text": "《Toxic Mary》借用聖母抱著孩子的構圖，卻在奶瓶上加入毒物符號。原展標把它連結到2003年倫敦展覽，讓照護、信任與傷害之間產生強烈反差。",
+        "correction": "應區分2003年圖像脈絡與拍賣目錄記錄的2004年網版印刷版本。不能只看展標就把這件物品認定為2003年原件。",
+        "refs": [
+          "toxic"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "27.jpg",
       "works": [
         "stop-search"
       ],
-      "note": "標牌寫《Stop and Search》，年代列2007年；版次待確認。",
+      "note": "童話人物接受盤查；展標提出對過度警戒、監控與權力的批評，可供學生用畫面證據支持或質疑。這件版畫類物件的版次與真偽仍待確認。",
       "kind": "僅確認照片標牌",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "27-2.jpg",
+      "caption": {
+        "title": "童話人物接受盤查",
+        "text": "原照片展標以《Stop and Search》及2007年介紹此圖：穿制服的人檢查桃樂絲的籃子，小狗在旁觀看。童話中的熟悉人物與安全檢查場景形成反差。",
+        "correction": "展標提出對過度警戒、監控與權力的批評，可供學生用畫面證據支持或質疑。這件版畫類物件的版次與真偽仍待確認。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "28.jpg",
       "works": [
         "heavy-weaponry"
       ],
-      "note": "多彩背景的武裝大象；所拍版本年代待確認。",
+      "note": "大象背上的飛彈；本照片沒有可確實辨讀的完整標牌；中文依可見圖像與既有研究補充。2002年其他版本與2009年多彩參考版本須分開，照片中物件的年代仍待確認。",
       "kind": "展場框裱作品或複製品",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "28-2.jpg",
+      "caption": {
+        "title": "大象背上的飛彈",
+        "text": "多彩背景前，一隻大象背著巨大的武器，讓動物身體、軍事力量與明亮色彩出現在一起。可比較它與《Love Is in the Air》如何處理武器與非暴力事物。",
+        "correction": "本照片沒有可確實辨讀的完整標牌；中文依可見圖像與既有研究補充。2002年其他版本與2009年多彩參考版本須分開，照片中物件的年代仍待確認。",
+        "refs": [
+          "heavy",
+          "heavyColour"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "29.jpg",
       "works": [
         "bust-installation"
       ],
-      "note": "像素化胸像；標牌辨讀與作者歸屬待確認。",
-      "kind": "裝置身分待確認",
+      "note": "被遮住臉孔的胸像；利物浦博物館2011至2012年年報確認班克斯曾出借同名胸像給沃克美術館；這能支持作品背景，仍不能證明照片中的展示物就是該原件。",
+      "kind": "展場胸像；原件或複製品待確認",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "被遮住臉孔的胸像",
+        "text": "展標可辨為《Cardinal Sin》，列2011年：傳統胸像的臉部被方形磁磚取代，產生像素遮蔽效果。展標將它連結到教會醜聞與權威形象受到質疑。",
+        "correction": "利物浦博物館2011至2012年年報確認班克斯曾出借同名胸像給沃克美術館；這能支持作品背景，仍不能證明照片中的展示物就是該原件。",
+        "refs": [
+          "cardinal"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "30.jpg",
       "works": [
         "i-fought-law"
       ],
-      "note": "標牌寫《I Fought the Law and I Won》，年代列2004年；版次待確認。",
+      "note": "被壓制的人，仍留下宣言；展板把它解讀為對反抗、控制與權力的提問。照片中的題名與年份只記錄展標說法；實際版次與原件身分仍待確認。",
       "kind": "僅確認照片標牌",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "30-2.jpg",
+      "caption": {
+        "title": "被壓制的人，仍留下宣言",
+        "text": "原展標以《I Fought the Law and I Won》及2004年介紹畫面：警察將人物壓倒，牆上卻寫著「我對抗法律，而且我贏了」。表面上的失敗與文字宣言互相衝突。",
+        "correction": "展板把它解讀為對反抗、控制與權力的提問。照片中的題名與年份只記錄展標說法；實際版次與原件身分仍待確認。",
+        "refs": []
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "31.jpg",
       "works": [
         "bird-grenade"
       ],
-      "note": "風景中的鳥與手榴彈；確切題名與作者待確認。",
+      "note": "鄉間風景中的手榴彈；沒有可確實辨讀的展標；以上為畫面觀察，不是翻譯不存在的說明。即使與已知鳥與手榴彈題材相似，本展品的確切題名、作者歸屬及原件身分仍待確認。",
       "kind": "作者歸屬待確認",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "31-2.jpg",
+      "caption": {
+        "title": "鄉間風景中的手榴彈",
+        "text": "看似平靜的鄉間風景前，一隻卡通鳥銜著手榴彈拉環。柔和風景、可愛動物與危險物件形成三重反差。",
+        "correction": "沒有可確實辨讀的展標；以上為畫面觀察，不是翻譯不存在的說明。即使與已知鳥與手榴彈題材相似，本展品的確切題名、作者歸屬及原件身分仍待確認。",
+        "refs": []
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "32.jpg",
       "works": [
         "sunflowers"
       ],
-      "note": "標牌寫《Sunflowers from Petrol Station》，年代列2005年。",
+      "note": "加油站來的向日葵；消費、環境衰退與美被商品化，是展標提出的解讀方向。所拍展品的真偽與版本仍未確認，作品題材的年代不等同這件展示物的製作年。",
       "kind": "僅確認照片標牌",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "32-2.jpg",
+      "caption": {
+        "title": "加油站來的向日葵",
+        "text": "《Sunflowers from Petrol Station》的原展標列2005年，將它描述為對梵谷向日葵的改寫。花朵低垂、花瓣散落，使熟悉的名畫題材呈現枯萎的樣子。",
+        "correction": "消費、環境衰退與美被商品化，是展標提出的解讀方向。所拍展品的真偽與版本仍未確認，作品題材的年代不等同這件展示物的製作年。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "33.jpg",
       "works": [
         "show-me-monet"
       ],
-      "note": "《Show Me the Monet》構圖；所拍物件未經認證。",
+      "note": "睡蓮池裡的購物車；展標將它解讀為對消費及環境疏忽的批評。已知原畫背景與本照片所拍物件的身分須分開：目前沒有證據認定這件框裱展品就是原畫。",
       "kind": "展場框裱作品或複製品",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "preferredFile": "33-2.jpg",
+      "caption": {
+        "title": "睡蓮池裡的購物車",
+        "text": "《Show Me the Monet》的原展標列2005年。畫面借用莫內式的橋與水景，加入購物車和交通錐，使理想風景與日常廢棄物同時出現。",
+        "correction": "展標將它解讀為對消費及環境疏忽的批評。已知原畫背景與本照片所拍物件的身分須分開：目前沒有證據認定這件框裱展品就是原畫。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "34.jpg",
       "works": [
         "ballet"
       ],
-      "note": "改造的芭蕾課堂場景；題名與作者待確認。",
+      "note": "芭蕾教室裡不尋常的觀看者；照片沒有可確實辨讀的標牌；以上僅整理可見內容，作品名稱、作者歸屬及原件身分仍待確認。",
       "kind": "作者歸屬待確認",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "芭蕾教室裡不尋常的觀看者",
+        "text": "畫面包含芭蕾舞者、練習教室與桌前觀看的人物。請比較古典繪畫式的場景與人物姿態，指出哪些安排讓你覺得不尋常。",
+        "correction": "照片沒有可確實辨讀的標牌；以上僅整理可見內容，作品名稱、作者歸屬及原件身分仍待確認。",
+        "refs": []
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
     },
     {
       "file": "35.jpg",
       "works": [
         "napalm"
       ],
-      "note": "《Napalm》圖像；與2.jpg同一題材，合併作品條目。",
+      "note": "商業笑臉與戰爭傷害；2004年版畫有拍賣目錄依據；照片中展品的版本未確認。這與2.jpg中的同一圖像合併為一張作品卡，不重複計數。圖片涉及兒童戰爭受苦，教師可依班級情況使用。",
       "kind": "展場作品或複製品",
       "photographer": "教師提供；未另提供攝影者姓名",
       "source": "教師提供的展場照片資料夾",
       "license": "依專案擁有者明確指示公開展示；原作者及攝影者權利保留，不宣稱額外授權。",
       "publicApproved": false,
-      "publicationAuthorizedByOwner": true
+      "publicationAuthorizedByOwner": true,
+      "caption": {
+        "title": "商業笑臉與戰爭傷害",
+        "text": "《Napalm》將受戰爭傷害的女孩與兩個帶笑的商業吉祥物並置。女孩的痛苦與娛樂、消費的形象互相衝突，讓觀眾重新看待熟悉的符號。",
+        "correction": "2004年版畫有拍賣目錄依據；照片中展品的版本未確認。這與2.jpg中的同一圖像合併為一張作品卡，不重複計數。圖片涉及兒童戰爭受苦，教師可依班級情況使用。",
+        "refs": [
+          "napalm"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
+    },
+    {
+      "file": "12-2.jpg",
+      "works": [
+        "ukraine"
+      ],
+      "kind": "展場展板",
+      "note": "教師提供的聚焦裁剪版；完整照片為12.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "12-2 Ukraine murals.jpg",
+      "originalFile": "12.jpg",
+      "caption": {
+        "title": "2022年：烏克蘭廢墟中的日常動作",
+        "text": "展板展示戰爭受損建築上的壁畫：孩子玩耍、人物洗澡、體操與柔道動作，都與破損牆面形成反差。現成的水泥障礙物、裂縫與廢墟成為畫面的一部分。",
+        "correction": "班克斯於2022年確認在烏克蘭創作七幅壁畫；這張拼圖呈現其中部分圖像，不能把六格照片誤算成整個系列只有六件。韌性、童年或權力反轉是可討論的解讀。",
+        "refs": [
+          "ukraine"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "18-2.jpg",
+      "works": [
+        "love-is-in-the-air"
+      ],
+      "kind": "展場框裱作品或複製品",
+      "note": "教師提供的聚焦裁剪版；完整照片為18.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "18-2.jpg",
+      "originalFile": "18.jpg",
+      "caption": {
+        "title": "花束取代武器",
+        "text": "展標把《Love Is in the Air》連結到2003年圖像，也稱它為《Flower Thrower》。人物做出用力投擲的姿勢，手中卻是花束，使衝突動作與和平象徵出現在同一畫面。",
+        "correction": "這張拍到紅底框裱展品，不能僅憑展標認定它就是2003年原始壁畫或經認證原件。人物是準備投擲花束的成年人，並非把花放入士兵槍口的男孩。",
+        "refs": [
+          "westbank"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "23-2.jpg",
+      "works": [
+        "laugh-now"
+      ],
+      "kind": "展場框裱作品或複製品",
+      "note": "教師提供的聚焦裁剪版；完整照片為23.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "23-2.jpg",
+      "originalFile": "23.jpg",
+      "caption": {
+        "title": "告示牌上的權力預告",
+        "text": "《Laugh Now》的告示大意是：「現在儘管笑吧，總有一天會由我們掌權。」展標把垂首的猴子連結到受壓迫者與韌性，讓看似弱勢的角色發出警告。",
+        "correction": "須區分2002年布萊頓壁畫圖像與2003年版畫；原照片展標列2003年，不能用它代表所有版本的創作年。這件展品的版次待確認。",
+        "refs": [
+          "laughHistory"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "24-2.jpg",
+      "works": [
+        "monkey-guns"
+      ],
+      "kind": "僅確認照片標牌",
+      "note": "教師提供的聚焦裁剪版；完整照片為24.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "24-2.jpg",
+      "originalFile": "24.jpg",
+      "caption": {
+        "title": "拿槍的猴子",
+        "text": "原照片展標題為《Monkey Guns》，列2003年。猴子雙手持槍的姿態，將動物形象與人類暴力並置；展標解讀為對權力落入不當使用者手中的諷刺。",
+        "correction": "目前只確認照片標牌與可見圖像，尚未獨立對應藝術家目錄、年代及所拍物件真偽。展標的解讀是討論起點，不是唯一答案。",
+        "refs": []
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "25-2.jpg",
+      "works": [
+        "pregnant-monkey"
+      ],
+      "kind": "僅確認照片標牌",
+      "note": "教師提供的聚焦裁剪版；完整照片為25.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "25-2.jpg",
+      "originalFile": "25.jpg",
+      "caption": {
+        "title": "孕婦姿態與猴子面孔",
+        "text": "原照片展標題為《Pregnant Monkey》，列2006年，並連結到洛杉磯展覽宣傳。圖像以孕婦肖像姿態配上猴子面孔與香菸，展標由此討論名人文化、媒體凝視及身體被商品化。",
+        "correction": "以上是可辨識展標的中文整理；宣傳圖像、後續印刷品與照片中的實際展品須分開，版次及原件身分未確認。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "26-2.jpg",
+      "works": [
+        "toxic-mary"
+      ],
+      "kind": "展場框裱作品或複製品",
+      "note": "教師提供的聚焦裁剪版；完整照片為26.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "26-2.jpg",
+      "originalFile": "26.jpg",
+      "caption": {
+        "title": "熟悉的母子圖像，異常的奶瓶",
+        "text": "《Toxic Mary》借用聖母抱著孩子的構圖，卻在奶瓶上加入毒物符號。原展標把它連結到2003年倫敦展覽，讓照護、信任與傷害之間產生強烈反差。",
+        "correction": "應區分2003年圖像脈絡與拍賣目錄記錄的2004年網版印刷版本。不能只看展標就把這件物品認定為2003年原件。",
+        "refs": [
+          "toxic"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "27-2.jpg",
+      "works": [
+        "stop-search"
+      ],
+      "kind": "僅確認照片標牌",
+      "note": "教師提供的聚焦裁剪版；完整照片為27.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "27-2.jpg",
+      "originalFile": "27.jpg",
+      "caption": {
+        "title": "童話人物接受盤查",
+        "text": "原照片展標以《Stop and Search》及2007年介紹此圖：穿制服的人檢查桃樂絲的籃子，小狗在旁觀看。童話中的熟悉人物與安全檢查場景形成反差。",
+        "correction": "展標提出對過度警戒、監控與權力的批評，可供學生用畫面證據支持或質疑。這件版畫類物件的版次與真偽仍待確認。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "28-2.jpg",
+      "works": [
+        "heavy-weaponry"
+      ],
+      "kind": "展場框裱作品或複製品",
+      "note": "教師提供的聚焦裁剪版；完整照片為28.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "28-2.jpg",
+      "originalFile": "28.jpg",
+      "caption": {
+        "title": "大象背上的飛彈",
+        "text": "多彩背景前，一隻大象背著巨大的武器，讓動物身體、軍事力量與明亮色彩出現在一起。可比較它與《Love Is in the Air》如何處理武器與非暴力事物。",
+        "correction": "本照片沒有可確實辨讀的完整標牌；中文依可見圖像與既有研究補充。2002年其他版本與2009年多彩參考版本須分開，照片中物件的年代仍待確認。",
+        "refs": [
+          "heavy",
+          "heavyColour"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "30-2.jpg",
+      "works": [
+        "i-fought-law"
+      ],
+      "kind": "僅確認照片標牌",
+      "note": "教師提供的聚焦裁剪版；完整照片為30.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "30-2.jpg",
+      "originalFile": "30.jpg",
+      "caption": {
+        "title": "被壓制的人，仍留下宣言",
+        "text": "原展標以《I Fought the Law and I Won》及2004年介紹畫面：警察將人物壓倒，牆上卻寫著「我對抗法律，而且我贏了」。表面上的失敗與文字宣言互相衝突。",
+        "correction": "展板把它解讀為對反抗、控制與權力的提問。照片中的題名與年份只記錄展標說法；實際版次與原件身分仍待確認。",
+        "refs": []
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "31-2.jpg",
+      "works": [
+        "bird-grenade"
+      ],
+      "kind": "作者歸屬待確認",
+      "note": "教師提供的聚焦裁剪版；完整照片為31.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "31-2.jpg",
+      "originalFile": "31.jpg",
+      "caption": {
+        "title": "鄉間風景中的手榴彈",
+        "text": "看似平靜的鄉間風景前，一隻卡通鳥銜著手榴彈拉環。柔和風景、可愛動物與危險物件形成三重反差。",
+        "correction": "沒有可確實辨讀的展標；以上為畫面觀察，不是翻譯不存在的說明。即使與已知鳥與手榴彈題材相似，本展品的確切題名、作者歸屬及原件身分仍待確認。",
+        "refs": []
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "32-2.jpg",
+      "works": [
+        "sunflowers"
+      ],
+      "kind": "僅確認照片標牌",
+      "note": "教師提供的聚焦裁剪版；完整照片為32.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "32-2.jpg",
+      "originalFile": "32.jpg",
+      "caption": {
+        "title": "加油站來的向日葵",
+        "text": "《Sunflowers from Petrol Station》的原展標列2005年，將它描述為對梵谷向日葵的改寫。花朵低垂、花瓣散落，使熟悉的名畫題材呈現枯萎的樣子。",
+        "correction": "消費、環境衰退與美被商品化，是展標提出的解讀方向。所拍展品的真偽與版本仍未確認，作品題材的年代不等同這件展示物的製作年。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "33-2.jpg",
+      "works": [
+        "show-me-monet"
+      ],
+      "kind": "展場框裱作品或複製品",
+      "note": "教師提供的聚焦裁剪版；完整照片為33.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "33-2.jpg",
+      "originalFile": "33.jpg",
+      "caption": {
+        "title": "睡蓮池裡的購物車",
+        "text": "《Show Me the Monet》的原展標列2005年。畫面借用莫內式的橋與水景，加入購物車和交通錐，使理想風景與日常廢棄物同時出現。",
+        "correction": "展標將它解讀為對消費及環境疏忽的批評。已知原畫背景與本照片所拍物件的身分須分開：目前沒有證據認定這件框裱展品就是原畫。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "4-2.jpg",
+      "works": [],
+      "kind": "展場展板",
+      "note": "教師提供的聚焦裁剪版；完整照片為4.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "4-2.jpg",
+      "originalFile": "4.jpg",
+      "caption": {
+        "title": "作品集與2008年模板藝術節",
+        "text": "上方展示作品集封面；下方介紹2008年倫敦的模板藝術節，邀請不同地方的創作者在共同空間留下作品，同時尊重其他人的圖像。",
+        "correction": "展板把《牆與作品》列在2007年，但出版社列有2005年精裝版與2006年平裝版，不能把2007年當成首版出版年。",
+        "refs": [
+          "wallPiece",
+          "tour"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "4-3.jpg",
+      "works": [],
+      "kind": "展場展板",
+      "note": "教師提供的聚焦裁剪版；完整照片為4.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "4-3.jpg",
+      "originalFile": "4.jpg",
+      "caption": {
+        "title": "2006年：受傷的電話亭與掀牆的女僕",
+        "text": "展板介紹被改成受傷模樣的紅色電話亭，以及把牆面當作布簾掀起的女僕圖像。下方則整理2006年洛杉磯倉庫展覽的背景。",
+        "correction": "這是生涯展板的聚焦照片，並非電話亭或壁畫原作的獨立現場攝影。細部地點、版本與原件身分須另有證據確認。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "6-2.jpg",
+      "works": [],
+      "kind": "展場展板",
+      "note": "教師提供的聚焦裁剪版；完整照片為6.jpg",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "6-2.jpg",
+      "originalFile": "6.jpg",
+      "caption": {
+        "title": "2013年：把紐約街道當作展場",
+        "text": "展板介紹一個月的紐約街頭計畫，將圖像與行動分散在城市各處；牆面、車輛及街道物件都可能成為作品的一部分。照片拼圖也呈現動物玩偶貨車等不同形式。",
+        "correction": "街頭作品透過專用網站、影像與社群媒體傳播。威比獎官方確認，班克斯於2014年獲年度人物，表揚這個計畫結合城市空間與網路參與。",
+        "refs": [
+          "webby",
+          "sale"
+        ]
+      },
+      "captionBasis": "依完整展場照片的標牌及查證資料整理；本圖採教師提供的裁剪版本。"
+    },
+    {
+      "file": "girl-with-balloon.jpg",
+      "works": [
+        "girl-with-balloon"
+      ],
+      "kind": "教師補充圖像；攝影來源及展品版本待確認",
+      "note": "女孩與紅色氣球；這是教師另行提供的圖像，未附可辨讀的展板。圖像題材與《Girl with Balloon》相符，攝影來源、版本及所拍物件真偽仍待確認。",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "Girl with balloon.jpg",
+      "caption": {
+        "title": "女孩與紅色氣球",
+        "text": "女孩向紅色心形氣球伸出手。人物、氣球及兩者之間的距離，能引導希望、失去或放手等不同解讀。",
+        "correction": "這是教師另行提供的圖像，未附可辨讀的展板。圖像題材與《Girl with Balloon》相符，攝影來源、版本及所拍物件真偽仍待確認。",
+        "refs": [
+          "tour"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
+    },
+    {
+      "file": "love-is-in-the-bin.jpg",
+      "works": [
+        "love-is-in-the-bin"
+      ],
+      "kind": "教師補充圖像；攝影來源及展品版本待確認",
+      "note": "畫框下方的畫布條；此為教師補充的《Love Is in the Bin》圖像，未附展板或原始攝影出處；不直接視為2018年拍賣現場攝影，也不以圖片證明所拍物件真偽。",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "Love is in the bin.jpg",
+      "caption": {
+        "title": "畫框下方的畫布條",
+        "text": "畫框下方垂下被切成條狀的畫布，讓原本完整的圖像呈現改變後的狀態。",
+        "correction": "此為教師補充的《Love Is in the Bin》圖像，未附展板或原始攝影出處；不直接視為2018年拍賣現場攝影，也不以圖片證明所拍物件真偽。",
+        "refs": [
+          "bin",
+          "bin2021"
+        ]
+      },
+      "captionBasis": "依可辨識標牌、圖像觀察及查證資料整理；未見清楚標牌處已註明。"
+    },
+    {
+      "file": "flower-in-gun-reference.jpg",
+      "works": [],
+      "kind": "課文比較圖；作者、年代與原始出處待確認",
+      "note": "課文補充圖：男孩、花與士兵；作者、確切題名、年代及原始地點尚未確認。網路販售頁使用班克斯名字，另有拍賣彙整將相似圖像列為仿作；這些都不足以確認原始作者。因此保留作為待查證比較圖，不收入已確認的班克斯作品卡。",
+      "photographer": "教師提供；攝影者另待確認",
+      "source": "教師補充的圖片資料夾",
+      "license": "依專案擁有者明確指示展示；原權利人權利保留，不宣稱額外授權。",
+      "publicApproved": false,
+      "publicationAuthorizedByOwner": true,
+      "sourceFile": "Flower in Gun Banksy.png",
+      "caption": {
+        "title": "課文補充圖：男孩、花與士兵",
+        "text": "畫面可見穿條紋上衣的男孩、持槍士兵與兩人之間的花。它適合與課文敘述比對人物、動作及花的位置，但相似的題材不等於同一件已確認作品。",
+        "correction": "作者、確切題名、年代及原始地點尚未確認。網路販售頁使用班克斯名字，另有拍賣彙整將相似圖像列為仿作；這些都不足以確認原始作者。因此保留作為待查證比較圖，不收入已確認的班克斯作品卡。",
+        "refs": [
+          "flowerReference"
+        ]
+      },
+      "captionBasis": "教師提供的比較圖，並非已確認的班克斯作品。"
     }
   ],
   "reviewed": "2026-12-23",
   "edition": "高中英語課程延伸｜視覺素養與思辨｜獨立教學展覽",
-  "language": "zh-Hant"
+  "language": "zh-Hant",
+  "captionArtworkNames": [
+    "Pulp Fiction",
+    "Les Misérables",
+    "Valentine’s Day Mascara",
+    "Morning Is Broken",
+    "Madonna with Child",
+    "Lighthouse",
+    "Cardinal Sin"
+  ],
+  "photoUpdate": {
+    "version": "2026-12-24-photo-captions",
+    "originals": 34,
+    "crops": 15,
+    "supplemental": 3,
+    "images": 52,
+    "referenceFile": "flower-in-gun-reference.jpg"
+  }
 };

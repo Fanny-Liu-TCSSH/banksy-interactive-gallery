@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dir=path.join(root,'.publish');
 const manifest=JSON.parse(await fs.readFile(path.join(dir,'release-manifest.json'),'utf8'));
-if(manifest.unauthorizedImages!==0||manifest.imageCount!==34||!manifest.publicationAuthorization?.instruction)throw Error('Photo publication record missing.');
+if(manifest.unauthorizedImages!==0||manifest.imageCount!==52||!manifest.publicationAuthorization?.instruction)throw Error('Photo publication record missing.');
 for(const [name,hash] of Object.entries(manifest.imageHashes)){const bytes=await fs.readFile(path.join(dir,name));if(createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Unreviewed photo change: '+name)}
 const allowed=new Set(manifest.files);
 async function scan(folder){for(const f of await fs.readdir(folder,{withFileTypes:true})){if(f.name==='.git')continue;const full=path.join(folder,f.name);if(f.isDirectory())await scan(full);else if(!allowed.has(path.relative(dir,full).replaceAll('\\','/')))throw Error('Unreviewed file in publication directory: '+full)}}await scan(dir);
@@ -22,7 +22,7 @@ if(!hasGit){const existing=optional('gh',['repo','view',repository,'--json','nam
 run('git',['add','--','.']);run('git',['add','-f','--','local-assets.js']);
 const staged=run('git',['diff','--cached','--name-only']);
 for(const name of staged.split('\n').filter(Boolean))if(!allowed.has(name))throw Error('Unreviewed staged file: '+name);
-if(staged)run('git',['commit','-m',hasGit?'Translate gallery interface and teaching content into Traditional Chinese':'Build Banksy learning gallery with owner-authorised photographs']);
+if(staged)run('git',['commit','-m',hasGit?'Add focused teacher photographs and Chinese exhibition-panel captions':'Build Banksy learning gallery with owner-authorised photographs']);
 if(!hasGit){run('gh',['repo','create',repository,'--public','--description','Independent B1-B2 Banksy teaching gallery with exhibition photographs.','--source','.','--remote','origin','--push'])}else run('git',['push','origin','main']);
 let pages=optional('gh',['api',`repos/${repository}/pages`]);
 if(pages.status!==0)pages={stdout:run('gh',['api','--method','POST',`repos/${repository}/pages`,'-f','source[branch]=main','-f','source[path]=/']),status:0};
